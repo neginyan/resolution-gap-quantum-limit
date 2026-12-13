@@ -1,12 +1,11 @@
-# resolution-gap-quantum-limit
+# The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator
 
-**The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator**
-
-Interval-arithmetic certificates and numerical checks for the paper by Taishi Namba (2026).
-
-**Paper:** T. Namba, *The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator*, preprint, Zenodo (2026), [doi:10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX) (all versions).
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156586.svg)](https://doi.org/10.5281/zenodo.25156586)
+[![verify](https://github.com/neginyan/resolution-gap-quantum-limit/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-quantum-limit/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+Interval-arithmetic certificates and numerical checks for the paper by **Taishi Namba** (Independent Researcher, Atsugi, Kanagawa, Japan).
+Paper (all versions): doi:[10.5281/zenodo.25156586](https://doi.org/10.5281/zenodo.25156586). Code (all versions): doi:[10.5281/zenodo.25156501](https://doi.org/10.5281/zenodo.25156501).
 
 ## The result in brief
 
@@ -89,7 +88,7 @@ The study was carried out with AI assistants (Anthropic Claude, Google Gemini an
 
 ## Citation
 
-Please cite the paper ([doi:10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX)) and this repository ([doi:10.5281/zenodo.YYYYYYYY](https://doi.org/10.5281/zenodo.YYYYYYYY)); see `CITATION.cff`.
+Please cite the paper ([doi:10.5281/zenodo.25156586](https://doi.org/10.5281/zenodo.25156586)) and this repository ([doi:10.5281/zenodo.25156501](https://doi.org/10.5281/zenodo.25156501)); see `CITATION.cff`.
 
 ## License
 
