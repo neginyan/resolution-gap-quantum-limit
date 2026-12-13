@@ -1,0 +1,16 @@
+C0  validation of the engine
+   sigma=0.1, displaced |1> at z=0                    : max rel. dev. of A, B, J, Gamma, S_p, sigma J g_Q vs the full-grid engine of FL: 7.3e-12;  zeta (log formula) vs full grid: 4.7e-07 J;  J log formula: 0.0e+00
+   sigma=0.1, cat on the side, pedestal long along v  : max rel. dev. of A, B, J, Gamma, S_p, sigma J g_Q vs the full-grid engine of FL: 5.8e-12;  zeta (log formula) vs full grid: 3.2e-07 J;  J log formula: 8.9e-16
+   sigma=0.1, squeezed |2> near the top               : max rel. dev. of A, B, J, Gamma, S_p, sigma J g_Q vs the full-grid engine of FL: 4.0e-12;  zeta (log formula) vs full grid: 4.7e-07 J;  J log formula: 9.5e-15
+   p-symmetric state (centred thermal(986) + eps |1> on the z-axis), sigma = 0.05:  sigma g_Q = 1.0000000000  (exact 1)
+   p-symmetric state (centred thermal(3.95e+06) + eps |1> on the z-axis), sigma = 0.001:  sigma g_Q = 1.0000000000  (exact 1)
+   p-symmetric state (centred thermal(3.95e+08) + eps |1> on the z-axis), sigma = 0.0001:  sigma g_Q = 1.0000000042  (exact 1)
+C1  corner states: pedestal as wide as (H2) allows (squeezed along v or w, moving in p), component at the bottom, the side, near the top
+   sigma=0.01   cat beta=1.5  z=1.57 kappa=3     eps=1.4e-04 Wmin/max=-6.7e-01 J=2.03e-04 Gamma/s^2=  2.835 CORNER | |sJg/Gamma-1|/sigma=0.0007 g sqrt(l+3.45)=    396.8 | R 2.3e-04 (own zeta 1.1e-03) | b=0.736 |dev|/(b Gamma)=9.9e-06
+   sigma=0.001  cat beta=1.5  z=1.57 kappa=3     eps=1.4e-06 Wmin/max=-6.7e-01 J=2.03e-06 Gamma/s^2=  2.835 CORNER | |sJg/Gamma-1|/sigma=0.0007 g sqrt(l+3.45)=   4499.4 | R 7.8e-05 (own zeta 1.0e-03) | b=0.176 |dev|/(b Gamma)=3.8e-06
+C2  optimization inside the corner: maximize |sigma J g_Q/Gamma - 1|/sigma over the component (weight, position, cat size, angle, phase)
+   sigma=0.001 pedestal r=0.8 th=-0.79: worst found |sJg/Gamma - 1| = 0.017 sigma  [eps=2.6e-05, J=2.16e-05, Gamma/s^2=24.76, W_min/max=-9.3e-01, cat beta=1.20 at z=1.46];  R 2.6e-03 (own zeta 3.0e-02);  b = 0.327
+SUMMARY: 5 states, 5 in the corner (W < 0 somewhere and Gamma < 25 sigma^2)
+   sigma = 0.01      2 corner states, J in [2.0e-04, 1.1e-03]:  max |sigma J g_Q/Gamma - 1|/sigma = 0.0099;  min g_Q sqrt(l+3.45) = 317.9;  theorem R <= 3.4e-03 (own zeta 1.5e-02);  b in [0.736, 1.192], max |dev|/(b Gamma) = 8.3e-05
+   sigma = 0.001     3 corner states, J in [2.0e-06, 2.2e-05]:  max |sigma J g_Q/Gamma - 1|/sigma = 0.0175;  min g_Q sqrt(l+3.45) = 3605.8;  theorem R <= 2.6e-03 (own zeta 3.0e-02);  b in [0.176, 0.327], max |dev|/(b Gamma) = 5.3e-05
+FN CORNER: theorem R and the inside bracket hold on every state; engine validated   [51 s]

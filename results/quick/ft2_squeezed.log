@@ -1,0 +1,7 @@
+check at q = 1, sigma = 1e-6: Gamma/(sigma J) = 0.399802327703 (two-dimensional quadrature), 0.399802327703 (ft_state.py); relative difference 1.8e-13
+check at q = 1, sigma = 1e-8: Gamma/(sigma J) = 0.325128507816 (two-dimensional quadrature), 0.325128507816 (ft_state.py); relative difference 1.1e-15
+ sigma    kappa  squeeze q | Gamma/(sigma J)   times sqrt(l) | ratio to q = 1 | J          eps0     Lam
+ 1e-8     0.2    1         | 0.31106467        1.3351        | 1.0000         | 7.979e-08  0.0450   6.200
+ 1e-8     0.2    10        | 0.21795049        0.9354        | 0.7007         | 1.139e-07  0.0412   6.378
+smallest ratio to the coherent mixture: 0.7007   (1/sqrt2 = 0.7071)
+FT2 SQUEEZED: DONE

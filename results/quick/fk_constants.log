@@ -1,0 +1,44 @@
+(1) theorem O (all density operators)
+    Z_1 <= 4.0362;  c_O = sqrt2/3 + sqrt(Z_1)/4 <= 0.97366;  score moment constant 3 + sqrt2 <= 4.41421
+    [ok]   c_O <= 0.9737
+    sigma <= 1/10 : C_D <= 1.6003
+    sigma <= 1/100: C_D <= 1.4782
+    [ok]   C_D(sigma <= 1/10) <= 1.6003 and C_D(sigma <= 1/100) <= 1.4783   (FI printed 1.4782 for the latter: the bound is 1.478217, a rounding slip of FI in the 5th digit)
+    Gamma >=  10 sigma^2:  sigma J g_Q >= 0.1992 Gamma (sigma <= 1/10),  0.2114 Gamma (sigma <= 1/100)
+    Gamma >=  25 sigma^2:  sigma J g_Q >= 0.5365 Gamma (sigma <= 1/10),  0.5414 Gamma (sigma <= 1/100)
+    Gamma >= 100 sigma^2:  sigma J g_Q >= 0.7868 Gamma (sigma <= 1/10),  0.7880 Gamma (sigma <= 1/100)
+    Gamma >= 400 sigma^2:  sigma J g_Q >= 0.8980 Gamma (sigma <= 1/10),  0.8983 Gamma (sigma <= 1/100)
+    [ok]   f_O(25) >= 0.5365 (sigma <= 1/10) and >= 0.5414 (sigma <= 1/100)
+(2) thermal pre-blur with lam = eta B, eta = 2e-4, in the case J <= (1 + 1/400) B
+    Delta_1/B <= 0.07252;  with eps = 1/50:  B^/B >= 0.88878
+    [ok]   B^ >= (7/8) B
+    m_1 = 2 lam/(1 - lam) in [2 eta B, 4.000800e-04]
+(3) main term for all density operators (finite energy, (H2)), sigma <= 1/100, w-blur m = 1/2, tau = 1/10
+    kappa_p in [0.40000, 0.40067];  (W3') constant (1+sqrt3)/0.9 <= 3.0356;  lambda++ >= 0.32794;  K_S <= 6.2761;  alpha >= 0.050660
+    sub-case 3a:  Gamma/(sigma J) >= c_a/sqrt(l + C_a),   c_a >= 0.01959,  C_a <= 3.4473
+    [ok]   c_a >= 0.0195 and C_a <= 3.45
+    case 1 (B < 400 Gamma): ratio > 0.2494;  case 2 (S* + c_s J > 1/(e tau kappa)): ratio > 229.54;  both exceed c_a/sqrt(l + C_a) <= 0.00690
+    [ok]   cases 1 and 2 are above the bound of sub-case 3a
+    sub-case 3b:  Gamma/(sigma J) >= 1/(sigma P(l)),  P(l) = 887.1 (4l + 10.100)(4l + 4.109)(2l + 4.122)^2
+    [ok]   sigma P(l)/sqrt(l + C_a) is increasing in sigma for l >= 5  ((ln P)'(5) = 0.582 < 1)
+    at sigma_0 = 2.3e-8:  sigma P(l) * 0.02/sqrt(l) <= 0.9001  (so 1/(sigma P) >= c_a/sqrt(l + C_a) for all sigma <= sigma_0)
+    [ok]   sigma_0 = 2.3e-8: the minimum is the first branch for every sigma <= sigma_0  (c_a <= 0.02)
+    sigma = 0.01    :  c_a/sqrt(l + C_a) >= 0.00690,   1/(sigma P(l)) >= 9.870e-07   (the minimum is the second branch here)
+    sigma = 0.0001  :  c_a/sqrt(l + C_a) >= 0.00551,   1/(sigma P(l)) >= 1.154e-05   (the minimum is the second branch here)
+    sigma = 1e-06   :  c_a/sqrt(l + C_a) >= 0.00471,   1/(sigma P(l)) >= 2.881e-04   (the minimum is the second branch here)
+(4) assembly (all density operators with Gamma >= 25 sigma^2, finite energy, (H2))
+    g_Q >= f_O(25) * Gamma/(sigma J) >= c_K/sqrt(l + C_a) for sigma <= 2.3e-8,   c_K = f_O c_a >= 0.01060,  C_a <= 3.447
+    [ok]   c_K >= 0.0105
+(5) theorem W+ (states with a nonnegative Wigner function; paper L applies to rho = W with eye sigma)
+    C_N^{W+}(sigma <= 1/100) <= 0.3084
+    C_N^{W+}(sigma <= 1/20) <= 0.3174
+    outside (M >= 112 sigma^2, sigma <= 1/100):  |N_Moyal| <= 0.08782 M,  sigma J g_Q >= 0.41218 M,  g_Q >= c''/sqrt(l + C'),  c'' >= 0.01736,  C' <= 2.9892   [classical L: 0.02106]
+    [ok]   c'' >= 0.0173 and C' <= 2.990
+    inside (J <= 1.1e-4):  Xi^2 <= 1.501864e-03, omega = 1/2 + 1/6 + sigma^2/24 <= 0.66676,  bracket <= 0.36703   [classical L: 0.24942]
+    => sigma J g_Q >= 0.6330 Gamma,  g_Q >= 0.05787/sqrt(l + C')  (inside, sigma <= 2.3e-8)
+    [ok]   bracket <= 0.37 and the inside constant exceeds c''
+(6) corollary (W3) of FI as a theorem:  A <= eps_0 B^2  =>  Bt_m >= B/2  for every 0 < m <= 1 and every density operator
+    eps_0 = 4e-7:  sup over B in (0, 1] of the (W3') loss / B  <= 0.3455  (tail B <= 2^-500: 1.7e-72);  thermal part <= 1/8
+    [ok]   loss <= (1/8 + 3/8) B, i.e. Bt_m >= B++ >= B/2
+    [ok]   the three logarithms are <= 3x + 40 for x = ln(1/B) >= 0
+ALL CLAIMS HOLD

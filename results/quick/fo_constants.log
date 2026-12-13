@@ -1,0 +1,12 @@
+FN constants re-checked on loading: all claims hold
+J-split assembly at the cut (sigma^2 = hbar/2), all density operators with (H2)
+    sigma <= 2.3e-08  J0 = 5.000e-07:  inside b <= 0.11366;  outside beta_out <= 0.11483 (= 0.11086 + 0.00397);  beta <= 0.11483;  g_Q >= 0.017261 / sqrt(l + 3.45)
+    sigma <= 1e-08    J0 = 2.240e-07:  inside b <= 0.09217;  outside beta_out <= 0.09283 (= 0.09020 + 0.00263);  beta <= 0.09283;  g_Q >= 0.017690 / sqrt(l + 3.45)
+    sigma <= 1e-10    J0 = 2.500e-09:  inside b <= 0.02916;  outside beta_out <= 0.02937 (= 0.02910 + 0.00027);  beta <= 0.02937;  g_Q >= 0.018927 / sqrt(l + 3.45)
+    sigma <= 1e-12    J0 = 4.000e-11:  inside b <= 0.01029;  outside beta_out <= 0.00854 (= 0.00852 + 0.00002);  beta <= 0.01029;  g_Q >= 0.019299 / sqrt(l + 3.45)
+    [ok] sigma <= 2.3e-8:  |sigma J g_Q - Gamma| <= 0.115 Gamma for every density operator with (H2);  g_Q >= 0.0172/sqrt(l + 3.45)
+    [ok] sigma <= 1e-8:  beta <= 0.093;  g_Q >= 0.0176/sqrt(l + 3.45)
+    [ok] the bracket shrinks with sigma:  beta(1e-10) <= 0.030,  beta(1e-12) <= 0.014
+    [ok] sigma/m(sigma) is increasing on (0, 1/e): d/dsigma [sigma^2 (l + C_a)] = sigma (2 l + 2 C_a - 1) > 0
+    [ok] the new constant improves the previous one (0.0095 at sigma <= 2.3e-8) by a factor >= 1.8
+ALL FO CONSTANT CLAIMS HOLD

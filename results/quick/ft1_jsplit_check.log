@@ -1,0 +1,14 @@
+Part 1: the families.  Ratios left/right (<= 1 means that the inequality holds); maxima over the states
+  sigma  eta    states  J range          | r_new   r_Xi(J)  r_Xi(Iz)  r_Sp    r_h     r_E2    r_Rp    r_N     | max |rem|/Gamma | wrong versions: W1      W2      W3
+  0.3    0.001  24     [3.54e-01, 1.983] | 0.0135  0.3389   0.5268    0.1953  0.2547  0.0208  0.0919  0.0135  | 0.0067          | 1.998   0.488   4.176   
+  0.3    0.1    39     [2.46e-01, 1.818] | 0.0437  0.2673   0.4095    0.2908  0.2087  0.1118  0.2065  0.0149  | 0.0551          | 1.832   0.727   3.273   
+  0.3    0.25   39     [2.25e-01, 1.600] | 0.0375  0.1882   0.2909    0.2903  0.1288  0.0993  0.1704  0.0129  | 0.0549          | 1.328   0.726   2.400   
+  0.3    0.5    39     [2.09e-01, 1.333] | 0.0248  0.1029   0.1438    0.2899  0.0633  0.0765  0.1040  0.0070  | 0.0545          | 0.738   0.725   1.372   
+Part 2: direct search on mixtures of three Gaussian states (differential evolution + Powell), sigma = 0.3
+  eta = 0.001  r_new  max 0.0496 (fine grid 0.0496)   330 evaluations
+  eta = 0.001  r_Sp   max 0.2578 (fine grid 0.2578)   330 evaluations
+  eta = 0.5    r_new  max 0.0181 (fine grid 0.0181)   330 evaluations
+  eta = 0.5    r_Sp   max 0.2912 (fine grid 0.2912)   330 evaluations
+Power check: the wrong versions are violated (largest left/right found):  W1 1.998   W2 0.727   W3 4.176
+done in 149 s
+FT1 JSPLIT CHECK: ALL PASS

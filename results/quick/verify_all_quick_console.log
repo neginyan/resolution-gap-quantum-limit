@@ -1,0 +1,30 @@
+verify_all (quick)
+[ok] Prop 20, Sec V: c_X and the shared constants of Sec V (the module also checks a threshold argument n      3 s   log: results/quick/blurred_constants.log
+[ok] Thm 35 (Z_1), Thm 41 (C_D), Thm 8 / Table IV (pure states), Cor 58                                       11 s   log: results/quick/fi_constants.log
+[ok] Thm B1 (c_O, f_O), Lemma 48 (B^ >= 7B/8), Thm 55 (0.01958, 3.4474, P), Cor 53 (eps_0)                     5 s   log: results/quick/fk_constants.log
+[ok] Thm 36 (psi), Thm 44 (R_4), Thm 45 (b)                                                                    4 s   log: results/quick/fm_constants.log
+[ok] independent recomputation: psi(1) at X = 87/25 (Z_1 <= 4.0362), k_jl, R_4, Thm 45 table rounded up        3 s   log: results/quick/fn_constants.log
+[ok] Thm 7 / Table III: the split by the information at the Husimi scale (0.0172, 0.0176, beta -> 0)           3 s   log: results/quick/fo_constants.log
+[ok] Thm 47: the two-shift remainder constants (theta = 2); re-run by the next certificate                     4 s   log: results/quick/fr_constants_A.log
+[ok] Thm 5, Cor 6, Table II, Thm 11, Thm 12, Table V: split by the information for eta < 1, sigma_0(eta),     82 s   log: results/quick/ft_constants_A.log
+[ok] Thm 9, Table I, Cor 10: mixtures of coherent states with the localized-ripple P function (1.388, 0.3     15 s   log: results/quick/ft_constants_B.log
+[ok] Sec V: identities and bounds for eta < 1 on families of states, wrong versions as power checks           46 s   log: results/quick/blurred_verify.log
+[ok] Sec V, Sec XI: the bounds behind the split by the information for eta < 1, families and direct searc    149 s   log: results/quick/ft1_jsplit_check.log
+[ok] Lemmas C2, C3, Sec XI: states without a finite first moment (heavy-tailed mixtures, pure states with     38 s   log: results/quick/fv_noq1_check.log
+[ok] Thm 41, Lemmas 39, 40, 42, 43, Thm 44: expansion and relative remainder on states with q > 0             15 s   log: results/quick/fn_verify.log
+[ok] App. C: reduction to q > 0 (convergence of the six quantities)                                           37 s   log: results/quick/fn_limits.log
+[ok] Thm 36 attack, remaining question (zeta vs J(1 + ln 1/J))                                                56 s   log: results/quick/fn_attack.log
+[ok] Secs X, XI: states with small strain-deficit form and negative W, deviation |sigma J g_Q/Gamma - 1|/     52 s   log: results/quick/fn_corner.log
+[ok] Sec IX.A: S_p <= (5/2) Gamma and Thm 44 with S_p -> (5/2) Gamma, monotonicity of beta_out                11 s   log: results/quick/fo_split.log
+[ok] Lemma 46, Thm 47: two-shift expansion for hbar/2 <= sigma^2 <= hbar against the Wigner function, wro    153 s   log: results/quick/fr_expansion_check.log
+[ok] Thm 9, Sec XI: the gap evaluation of the localized-ripple mixtures against the definition (Moyal flu     23 s   log: results/quick/ft_bruteforce.log
+[ok] Sec XI: relative remainder of the localized-ripple mixtures at small widths, eta = 0 ... 1/2, agains     12 s   log: results/quick/ft1_small_sigma.log
+[ok] Table I, Sec XI: g_Q of the localized-ripple mixtures, sigma = 1e-4 ... 1e-100; sqrt2 x classical; w     49 s   log: results/quick/ft2_table.log
+[ok] Sec X.C, Sec XI (numerical only): mixtures of squeezed coherent states, strain-deficit ratio against      2 s   log: results/quick/ft2_squeezed.log
+[ok] Thm 35: vortex lattices (hexagonal 3.7704)                                                                1 s   log: results/quick/lattice_limit.log
+[skip] Thm 36 and the remaining question: 1.28 and 1.13 (full run)                                          (full only)
+[skip] Sec X.B: the first-order condition is false (ripples), Cor 53 not broken                             (full only)
+[skip] Sec IX.B: smallest gap of pure states, sigma = 0.1                                                   (full only)
+[skip] Sec IX.B: smallest gap of pure states, sigma = 0.05                                                  (full only)
+[skip] Sec V: attacks for eta < 1 (full only)                                                               (full only)
+ALL CHECKS PASSED   [772 s]

@@ -1,0 +1,52 @@
+Stage FN constants (independent of FM and FI code; interval arithmetic)
+(1) theorem Z'
+    [ok] flat-state identity sum_j S_j(1)/j! = 1: enclosed in [1.00000000000000000000, 1.00000000000000000000] (j < 40; the rest < 1e-40)
+    [ok] closed-form bounds at X = 1/100: S_0 <= X, S_1 >= X^2/4 - X^3/9, T = X - S_0 - S_1 <= X^3/18 (with rational enclosures of S_0, S_1)
+    [ok] closed-form bounds at X = 1/3: S_0 <= X, S_1 >= X^2/4 - X^3/9, T = X - S_0 - S_1 <= X^3/18 (with rational enclosures of S_0, S_1)
+    [ok] closed-form bounds at X = 1: S_0 <= X, S_1 >= X^2/4 - X^3/9, T = X - S_0 - S_1 <= X^3/18 (with rational enclosures of S_0, S_1)
+    J0 = 1e-08        psibar = 0.0001886 (X = 0.00042)  psibar/sqrt(J0) = 1.8857   closed form c sqrt J/(1 - c sqrt J) = 0.0001886
+    J0 = 1e-06        psibar = 0.0018867 (X = 0.00424)  psibar/sqrt(J0) = 1.8867   closed form c sqrt J/(1 - c sqrt J) = 0.0018892
+    J0 = 0.0001       psibar = 0.0189620 (X = 0.04243)  psibar/sqrt(J0) = 1.8962   closed form c sqrt J/(1 - c sqrt J) = 0.0192186
+    J0 = 0.000135249  psibar = 0.0220722 (X = 0.04934)  psibar/sqrt(J0) = 1.8979   closed form c sqrt J/(1 - c sqrt J) = 0.0224208
+    J0 = 0.000113609  psibar = 0.0202185 (X = 0.04522)  psibar/sqrt(J0) = 1.8969   closed form c sqrt J/(1 - c sqrt J) = 0.0205106
+    J0 = 5.9957e-05   psibar = 0.0146641 (X = 0.03285)  psibar/sqrt(J0) = 1.8938   closed form c sqrt J/(1 - c sqrt J) = 0.0148170
+    J0 = 0.001        psibar = 0.0606909 (X = 0.13416)  psibar/sqrt(J0) = 1.9192   closed form c sqrt J/(1 - c sqrt J) = 0.0634095
+    J0 = 0.01         psibar = 0.1993016 (X = 0.40305)  psibar/sqrt(J0) = 1.9930   closed form c sqrt J/(1 - c sqrt J) = 0.2323798
+    J0 = 0.05         psibar = 0.4758345 (X = 0.90125)  psibar/sqrt(J0) = 2.1280   closed form c sqrt J/(1 - c sqrt J) = 0.7290180
+    J0 = 0.1          psibar = 0.7058692 (X = 1.20748)  psibar/sqrt(J0) = 2.2322
+    J0 = 1            psibar = 3.0361851 (X = 3.48000)  psibar/sqrt(J0) = 3.0362
+    [ok] psibar(1) <= 3.0362 (= Z_1 bound of theorem Z minus 1)
+(2) zbar_j and u_jl (own recursion), the tail
+    zbar_1 = 4.036228  zbar_2 = 13.5932  zbar_3 = 57.165   (all-j bound 2e(j+1)!: True)
+    [ok] zbar_j <= 2e (j+1)! for j <= 14 (used in the tail induction)
+    [ok] tail induction: v_n <= 4 for n <= 14 (max 1.000) and the step keeps v_n <= 4 (step value <= 1.139 for n >= 15)
+(3) k_jl:  k_30 <= 2.000000  k_21 <= 0.666667  (sigma <= 2.3e-8);  k_30 <= 2.004667  k_21 <= 0.667333  (sigma <= 1/10)
+(4) theorem O constants (recomputed): c_O <= 0.973664,  C_D(sigma <= 1/100) <= 1.477907
+    [ok] c_O <= 0.9737 and C_D <= 1.4783 (FK, with FK's erratum)
+    sigma <= 1/10: R_4 <= 0.08472;  sigma <= 1/100: R_4 <= 0.007806;  sigma <= 2.3e-8: R_4 <= 1.779e-08
+    [ok] R_4(1/10) <= 0.0883, R_4(1/100) <= 0.0082, R_4(2.3e-8) <= 1.9e-8 (FM's report)
+(5) the corner theorem: FM's numbers against FN's
+    sigma <= 2.3e-08  gamma = 25:  J0 = 1.35249e-04 (FM 1.3525e-04)  psibar = 0.022072 (FM 0.022080)  Xi = 0.08734 (FM 0.08734)  r_3 = 0.00616 (FM 0.00616)  x = 0.38806 (FM 0.38810)  rho = 0.12270 (FM 0.12270)
+        b <= 0.53725 (FM 0.53725)   f_O >= 0.54142 (FM 0.54141)   c = min(f_O, 1 - b) c_a >= 0.009024 (FM 0.009024)   alpha >= 0.050661
+    sigma <= 2.3e-08  gamma = 21:  J0 = 1.13609e-04 (FM 1.1361e-04)  psibar = 0.020219 (FM 0.020219)  Xi = 0.08354 (FM 0.08354)  r_3 = 0.00564 (FM 0.00564)  x = 0.37117 (FM 0.37117)  rho = 0.11217 (FM 0.11217)
+        b <= 0.50976 (FM 0.50976)   f_O >= 0.49278 (FM 0.49276)   c = min(f_O, 1 - b) c_a >= 0.009560 (FM 0.009560)   alpha >= 0.050661
+    sigma <= 1e-08    gamma = 25:  J0 = 5.99565e-05 (FM 5.9960e-05)  psibar = 0.014664 (FM 0.014664)  Xi = 0.07101 (FM 0.07101)  r_3 = 0.00407 (FM 0.00407)  x = 0.31549 (FM 0.31549)  rho = 0.08087 (FM 0.08087)
+        b <= 0.42191 (FM 0.42191)   f_O >= 0.54142 (FM 0.54141)   c = min(f_O, 1 - b) c_a >= 0.010558 (FM 0.010557)   alpha >= 0.050661
+    [ok] theorem K(d): b(25, 2.3e-8) <= 0.538, c >= 0.0090
+    [ok] theorem K*(1): gamma = 21, sigma <= 2.3e-8: min(f_O, 1 - b) c_a >= 0.0095
+    [ok] theorem K*(2): gamma = 25, sigma <= 1e-8: 1 - b >= f_O(25) and c >= 0.0105
+    [ok] sigma sqrt(ln(1/sigma) + C_a) increasing on (0, 1/e) (derivative of sigma^2 (l + C): sigma (2 l + 2 C - 1) > 0)
+    [ok] the corner thresholds: J0(2.3e-8, 25) < 1.36e-4, J0(2.3e-8, 21) < 1.137e-4, J0(1e-8, 25) < 6.0e-5
+(6) theorem I table (b for J <= J0, sigma <= sigma_1), FM section 3.7
+    sigma <= 2.3e-08  0.13642 (FM 0.13642, printed 0.136 <)  0.25392 (FM 0.25392, printed 0.254)  0.49067 (FM 0.49067, printed 0.491)  0.68707 (FM 0.68707, printed 0.687 <)  1.02013 (FM 1.02013, printed 1.020 <)
+    sigma <= 0.001    0.14806 (FM 0.14853, printed 0.149)  0.26570 (FM 0.26617, printed 0.266 <)  0.50281 (FM 0.50329, printed 0.503 <)  0.69949 (FM 0.69998, printed 0.700)  1.03295 (FM 1.03346, printed 1.033 <)
+    sigma <= 0.01     0.26773 (FM 0.27335, printed 0.273 <)  0.38157 (FM 0.38694, printed 0.387)  0.61802 (FM 0.62325, printed 0.623 <)  0.81580 (FM 0.82102, printed 0.821 <)  1.15172 (FM 1.15699, printed 1.157)
+    [ok] FN's b <= FM's b in every entry (FN uses a sharper sign test for k_jl, so it is smaller at sigma = 1e-2)
+    NOTE: 9 of FM's 15 printed entries are rounded to nearest and lie below FM's own certified bound by less than 5e-4 ("<");
+          as a table of upper bounds they should be rounded up (e.g. 0.136 -> 0.137, 1.033 -> 1.034).  Theorems K(d) and K* do not use this table.
+(7) theorem R remarks of FM section 3.6 (sigma <= 1/10)
+    J <= 0.0001  Xi <= 0.08087  r_3 <= 0.00547
+    J <= 0.01    Xi <= 0.27669  r_3 <= 0.06404
+    J <= 1       Xi <= 1.03244  r_3 <= 1.35346
+    [ok] Xi(1e-4) <= 0.081, Xi(1e-2) <= 0.277, Xi(1) <= 1.033 (FM section 3.6)
+ALL FN CONSTANT CLAIMS HOLD

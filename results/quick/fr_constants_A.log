@@ -1,0 +1,28 @@
+fn_constants.py re-checked on loading: all claims hold
+Part 1: eta in [1/2, 1]  (theta = 1/eta in [1, 2]); the worst case theta = 2 bounds all theta
+    [ok] theta = 1 reproduces the Husimi-scale constants: R_4^1(2.3e-8) = R_4(2.3e-8) <= 1.9e-8, jcoef = 5/12, and b(5e-7, 2.3e-8) <= 0.11367
+    [ok] tail: kbar_jl <= 2 2^n for 4 <= n <= 40 at theta = 2, c <= 1/10 (and for all n: 2^n + 2 + t1^2 2^n/3 <= 2 2^n when 2^n >= 4, t1 <= 1)
+    [ok] the coefficients: theta/4 + 1/(12 theta) is increasing on [1, 2] (derivative 1/4 - 1/(12 theta^2) >= 1/6); values 1/3 at 1 and 13/24 at 2
+    c <= 2.3e-08  J0 = 4.86e-07:  Theta_2(J0) <= 0.03780  r_3 <= 1.953e-03  R_4 <= 1.848e-07 | inside b <= 0.22104;  outside beta_out <= 0.22110 (= 0.19937 + 0.02174);  beta <= 0.22110
+    c <= 1e-08    J0 = 2.18e-07:  Theta_2(J0) <= 0.03093  r_3 <= 1.307e-03  R_4 <= 8.033e-08 | inside b <= 0.17643;  outside beta_out <= 0.17654 (= 0.16217 + 0.01438);  beta <= 0.17654
+    c <= 6e-10    J0 = 1.43e-08:  Theta_2(J0) <= 0.01565  r_3 <= 3.346e-04  R_4 <= 4.820e-09 | inside b <= 0.08438;  outside beta_out <= 0.08445 (= 0.08088 + 0.00358);  beta <= 0.08445
+    c <= 1e-10    J0 = 2.50e-09:  Theta_2(J0) <= 0.01012  r_3 <= 1.399e-04  R_4 <= 8.033e-10 | inside b <= 0.05344;  outside beta_out <= 0.05344 (= 0.05196 + 0.00148);  beta <= 0.05344
+    c <= 1e-12    J0 = 2.75e-11:  Theta_2(J0) <= 0.00328  r_3 <= 1.467e-05  R_4 <= 8.033e-12 | inside b <= 0.01687;  outside beta_out <= 0.01686 (= 0.01670 + 0.00016);  beta <= 0.01687
+    [ok] sigma <= 6e-10, every eta in [1/2, 1]:  |sigma J g_Q - Gamma| <= 0.0846 Gamma
+    [ok] sigma <= 2.3e-8, every eta in [1/2, 1]:  |sigma J g_Q - Gamma| <= 0.2212 Gamma
+    [ok] sigma <= 1e-8: beta <= 0.1766;  sigma <= 1e-10: beta <= 0.0535;  sigma <= 1e-12: beta <= 0.0169
+    [ok] c/m(c) is increasing on (0, 1/e)  (d/dc [c^2 (ln(1/c) + C_a)] = c (2 ln(1/c) + 2 C_a - 1) > 0)
+    [ok] strain-deficit form for eta >= 1/2 (Theorem 9): sqrt(1/2) 0.01958 >= 0.0138 and ln(2)/2 + 3.4474 <= 3.80
+    [ok] eta in [1/2, 1], sigma <= 6e-10:  g_Q >= (1 - beta) 0.0138/sqrt(l + 3.80) >= 0.0126/sqrt(l + 3.80)
+    [ok] eta in [1/2, 1], sigma <= 2.3e-8: g_Q >= 0.0107/sqrt(l + 3.80)
+Part 2: eta in [0, 1/2]  (Theorem 5 with the constants of eta = 1/2, for every eta <= 1/2)
+    [ok] Step 1, every eta <= 1/2: for J~ <= 1.01e-5 the bracket b_1 + b_2 + b_3 <= 0.0766 + 0.0697 + 0.1026 <= 1/4
+    [ok] Step 2 at eta = 1/2: J~max(6.02e-10) <= 1.009e-05 <= 1.01e-5, the logarithm exceeds one, 4 C_o sigma~^2 <= 1/(e tau_B)
+    [ok] Step 2, monotone in eta: J~max(eta, sigma~) is increasing in C_o = 100 kappa^2 when the logarithm exceeds 1/2 (d/dC[C^2 (a - ln C)] = C(2(a - ln C) - 1)); spot check at eta = 0, 1/10, 1/4, 2/5, 49/100
+    [ok] part (a), uniform in eta: delta_out <= 0.22523 <= 1/4
+    [ok] eta <= 1/2, sigma <= 6e-10:  g_Q >= c'_eta/sqrt(l + C'_eta) with c'_eta >= 0.06857 sqrt(1/2) >= 0.0484 and C'_eta <= 2.990 + ln(2)/2 <= 3.337
+    [ok] the width: sigma~ = sigma sqrt(1 - eta) <= sigma <= 6e-10 <= 6.02e-10 = sigma~_0(1/2), and a = sigma sqrt(kappa) <= sqrt2 6e-10 <= 1e-2
+Part 3: one pair (c, C) for all widths
+    [ok] for every eta in [0, 1], sigma <= 6e-10, (Q1) and (H2):  g_Q >= 0.0126/sqrt(ln(1/sigma) + 3.80)   (eta <= 1/2: 0.0484/sqrt(l + 3.337);  eta >= 1/2: 0.0126/sqrt(l + 3.80))
+    [ok] and sigma J g_Q >= 0.9154 Gamma (eta >= 1/2), >= 0.75 Gamma (eta <= 1/2)
+ALL FR-A CONSTANT CLAIMS HOLD

@@ -1,0 +1,14 @@
+check: q and X from the density matrix (closed forms) vs from W (Fock-basis Wigner functions + FFT), N = 10:  q 2.3e-15,  X 2.9e-15
+pure cat:  limit  J = 1.000000  Gamma = 1.032340  sigma J g_Q = 1.032420  |sigma J g_Q - Gamma| = 7.94e-05  theorem R right side = 3.6009e-02
+   N = 12  eps = 0.01   ||rho_N,eps - rho||_1 = 4.42e-02   sup|q_N - q| = 3.13e-03 (<= dist/pi = 1.41e-02: yes)   max rel. change of the six quantities = 5.79e-02   theorem R: 1.911e-04 <= 3.524e-02 (yes)   right side / limit = 0.9786
+   N = 12  eps = 1e-05  ||rho_N,eps - rho||_1 = 3.31e-02   sup|q_N - q| = 1.11e-03 (<= dist/pi = 1.05e-02: yes)   max rel. change of the six quantities = 1.89e-02   theorem R: 1.054e-04 <= 3.617e-02 (yes)   right side / limit = 1.0045
+   N = 30  eps = 0.01   ||rho_N,eps - rho||_1 = 1.98e-02   sup|q_N - q| = 3.13e-03 (<= dist/pi = 6.31e-03: yes)   max rel. change of the six quantities = 6.28e-02   theorem R: 1.685e-04 <= 3.507e-02 (yes)   right side / limit = 0.9740
+   N = 30  eps = 1e-05  ||rho_N,eps - rho||_1 = 1.98e-05   sup|q_N - q| = 3.13e-06 (<= dist/pi = 6.31e-06: yes)   max rel. change of the six quantities = 1.46e-04   theorem R: 8.264e-05 <= 3.601e-02 (yes)   right side / limit = 0.9999
+   finest step: max relative change 1.5e-04, right side of theorem R / limit = 0.999921
+cat + thermal (W < 0):  limit  J = 0.622524  Gamma = 0.789491  sigma J g_Q = 0.789832  |sigma J g_Q - Gamma| = 3.40e-04  theorem R right side = 2.4925e-02
+   N = 12  eps = 0.01   ||rho_N,eps - rho||_1 = 3.39e-02   sup|q_N - q| = 2.68e-03 (<= dist/pi = 1.08e-02: yes)   max rel. change of the six quantities = 1.03e-02   theorem R: 3.613e-04 <= 2.490e-02 (yes)   right side / limit = 0.9992
+   N = 12  eps = 1e-05  ||rho_N,eps - rho||_1 = 2.33e-02   sup|q_N - q| = 7.81e-04 (<= dist/pi = 7.40e-03: yes)   max rel. change of the six quantities = 2.22e-02   theorem R: 3.561e-04 <= 2.505e-02 (yes)   right side / limit = 1.0051
+   N = 30  eps = 0.01   ||rho_N,eps - rho||_1 = 1.69e-02   sup|q_N - q| = 2.67e-03 (<= dist/pi = 5.37e-03: yes)   max rel. change of the six quantities = 1.72e-02   theorem R: 3.459e-04 <= 2.478e-02 (yes)   right side / limit = 0.9941
+   N = 30  eps = 1e-05  ||rho_N,eps - rho||_1 = 1.69e-05   sup|q_N - q| = 2.67e-06 (<= dist/pi = 5.37e-06: yes)   max rel. change of the six quantities = 1.77e-05   theorem R: 3.405e-04 <= 2.492e-02 (yes)   right side / limit = 1.0000
+   finest step: max relative change 1.8e-05, right side of theorem R / limit = 0.999994
+FN LIMITS: the six quantities and the right side of theorem R converge; theorem R holds at every step   [36 s]

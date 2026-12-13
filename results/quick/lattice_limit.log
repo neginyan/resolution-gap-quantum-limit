@@ -1,0 +1,5 @@
+hex lattice, zeros within radius 12 (  150 zeros): cell area 3.1419 (pi = 3.1416)   int_cell u^2 = 0.83323   4 pi Z = 3.7704   Z = 0.3000
+hex lattice, zeros within radius 25 (  636 zeros): cell area 3.1419 (pi = 3.1416)   int_cell u^2 = 0.83323   4 pi Z = 3.7704   Z = 0.3000
+sq  lattice, zeros within radius 12 (  144 zeros): cell area 3.1416 (pi = 3.1416)   int_cell u^2 = 0.85997   4 pi Z = 3.6531   Z = 0.2907
+sq  lattice, zeros within radius 25 (  620 zeros): cell area 3.1416 (pi = 3.1416)   int_cell u^2 = 0.85999   4 pi Z = 3.6531   Z = 0.2907
+LATTICE LIMIT DONE: hexagonal 4 pi Z = 3.7704 (Z = 0.3000), square 3.6531 (Z = 0.2907);  FH target 2 broken, proved bound 4.0362 holds

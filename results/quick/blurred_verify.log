@@ -1,0 +1,14 @@
+[verify] sigma=0.300 eta=0.200 (hbar=0.0360, kappa=1.25)  15 states, 11s
+   identities: Q-representation 2.4e-10;  (star) vs Moyal flux 1.9e-10;  kick formula 1.5e-07 (relative)
+   wrong versions: e^eps dropped: error >= 1.1e-02;  kappa -> 1: error >= 2.1e-02;  kick dropped: nonzero on 9 states (max 7.3e-05)
+   bounds (left/right, <= 1 means it holds):  R Taylor 0.1530 | R Wick 0.2282 | Wick remainder 0.0345 (Lemma H in L2: 0.4055) | h 0.2216 | G 0.5546 | kick 0.0590 (thm form 0.0224) | outer 0.0382 | posterior 0.9793
+   r_R = |R'_W|/(sigma^2 sqrt J): max 0.1584 (D comb K=7 k0=3);  C_R = 1.035, naive 0.6455;   FE candidate N3 ratio: max 0.0351;  -(E2+R'+N)/Gamma max 0.0550
+   violations: none
+[verify] sigma=0.300 eta=0.500 (hbar=0.0900, kappa=2.00)  15 states, 6s
+   identities: Q-representation 8.3e-11;  (star) vs Moyal flux 2.7e-10;  kick formula 1.4e-06 (relative)
+   wrong versions: e^eps dropped: error >= 4.4e-02;  kappa -> 1: error >= 5.3e-02;  kick dropped: nonzero on 9 states (max 3.7e-04)
+   bounds (left/right, <= 1 means it holds):  R Taylor 0.0615 | R Wick 0.1368 | Wick remainder 0.0163 (Lemma H in L2: 0.1306) | h 0.0882 | G 0.3884 | kick 0.0422 (thm form 0.0106) | outer 0.0204 | posterior 0.9474
+   r_R = |R'_W|/(sigma^2 sqrt J): max 0.1538 (A squeezed var_w=4 sigma (M optimum));  C_R = 2.501, naive 0.6455;   FE candidate N3 ratio: max 0.0254;  -(E2+R'+N)/Gamma max 0.0545
+   violations: none
+[classical] sigma=0.30: max (Gamma - sigma J g)/(sqrt2 sigma sqrt(Gamma) + 0.908 sigma^2) = 0.0358 (<= 1 holds); with Gamma >= 10 sigma^2: max -(E2+R')/Gamma = 0.0139 at Gamma/sigma^2 = 10.0 (the bound allows sqrt(2/10) + 0.0908 = 0.538)
+done in 45s; results in /home/claude/fv/repo/results/quick/blurred/

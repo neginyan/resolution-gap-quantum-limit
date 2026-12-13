@@ -1,0 +1,12 @@
+(a) Gaussian states, closed form: maximize S_p/Gamma over the mean position z_c, the squeezing and its angle, the thermal excess
+    sigma = 0.1    max S_p/Gamma = 1.2905 (bound 2.5)  at z_c = 0.000, r = 2.27, angle = -2.29, nbar = 1.25e-34
+    sigma = 0.001  max S_p/Gamma = 1.9542 (bound 2.5)  at z_c = 0.214, r = 4.91, angle = 0.79, nbar = 0.000371
+(b) grid states with q > 0 (FN's families), theorem R with S_p replaced by (5/2) Gamma
+    8 states: max S_p/Gamma = 1.9542;  S2 ratio <= 0.0076
+(c) corner states of FN's engine (pedestal as wide as (H2) allows + a cat), sigma = 1e-2 ... 1e-4 (the engine's validated range;
+    at sigma <= 1e-5 double-precision cancellation in ln q(a + it) - ln q(a - it) makes the gap depend on the grid: not used)
+    12 states
+S3  beta_out on a grid of J (1e-9 ... 1) and sigma (1e-12 ... 2.3e-8)
+    decreasing in J at every sigma: True
+SUMMARY  max S_p/Gamma = 1.9542 (<= 2.5);  theorem R with S_p -> (5/2) Gamma: max ratio 0.0076 (<= 1);  power: false "S_p <= Gamma/2" broken by 2 states, right side/100 broken (max 0.8)
+FO SPLIT: S1, S2 not broken; S3 holds; power checks detected   [11 s]

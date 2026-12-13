@@ -1,0 +1,50 @@
+(1) vortex strengths  Z_j <= zbar_j  (Z_1 = 4 pi Z):
+    j=1: zbar_j = 4.0362  at R^2 = 7/2   (crude all-j bound 2e(j+1)! = 10.9)
+    j=2: zbar_j = 13.5932  at R^2 = 13/2   (crude all-j bound 2e(j+1)! = 32.6)
+    j=3: zbar_j = 57.1648  at R^2 = 75/8   (crude all-j bound 2e(j+1)! = 130.5)
+    j=4: zbar_j = 294.0586  at R^2 = 95/8   (crude all-j bound 2e(j+1)! = 652.4)
+    j=5: zbar_j = 1816.8332  at R^2 = 103/8   (crude all-j bound 2e(j+1)! = 3914.3)
+    j=6: zbar_j = 13164.2135  at R^2 = 111/8   (crude all-j bound 2e(j+1)! = 27400.4)
+    => 4 pi Z <= 4.0362,  Z <= 0.32119   [conjectured 1/(2 pi) = 0.15915 is FALSE: the hexagonal vortex lattice has Z -> 0.30003]
+(2,3) pure states (Z_0 = 0), sigma <= 1/10:
+    u_11 <= 2.1000  u_21 <= 3.5556  u_12 <= 6.2462  u_22 <= 13.3769  u_13 <= 10.8602  u_31 <= 6.9371
+    n=3: U_n <= 5.7174  K_n <= 4.9074  contribution to C_3 <= 1.02139
+    n=4: U_n <= 6.7187  K_n <= 6.8885  contribution to C_3 <= 0.06352
+    n=5: U_n <= 6.5662  K_n <= 8.1515  contribution to C_3 <= 0.00333
+    n=6: U_n <= 5.4275  K_n <= 7.6018  contribution to C_3 <= 0.00014
+    tail (n > 14) <= 1.50e-08
+    pure states (Z_0 = 0), sigma <= 1/10  : C_3 <= 1.0884
+    pure states (Z_0 = 0), sigma <= 1/20  : C_3 <= 1.0382
+    pure states (Z_0 = 0), sigma <= 1/100 : C_3 <= 1.0007
+(2,3) all states (Z_0 <= 1), sigma <= 1/10:
+    u_11 <= 4.1090  u_21 <= 7.2425  u_12 <= 6.4471  u_22 <= 17.7636  u_13 <= 10.8802  u_31 <= 14.4978
+    n=3: U_n <= 7.6613  K_n <= 6.2046  contribution to C_3 <= 1.34545
+    n=4: U_n <= 9.0788  K_n <= 8.6738  contribution to C_3 <= 0.08385
+    n=5: U_n <= 8.3356  K_n <= 9.8009  contribution to C_3 <= 0.00414
+    n=6: U_n <= 6.8495  K_n <= 9.3251  contribution to C_3 <= 0.00018
+    tail (n > 14) <= 1.50e-08
+    all states (Z_0 <= 1), sigma <= 1/10  : C_3 <= 1.4336
+    all states (Z_0 <= 1), sigma <= 1/20  : C_3 <= 1.3639
+    all states (Z_0 <= 1), sigma <= 1/100 : C_3 <= 1.3115
+(4) Theorem D (all states):  |sigma J g_Q - Gamma - c_A calA - c_B calB| <= C_D sigma^2
+    sigma <= 1/10  : C_D = 1/6 + C_3 <= 1.6003
+    sigma <= 1/100 : C_D = 1/6 + C_3 <= 1.4782
+(5) Theorem P (pure states):  |sigma g_Q - Gamma| <= (sigma/3) sqrt(2 S_p) + C_4 sigma^2,   g_Q >= c_1(sigma_1) for all sigma <= sigma_1
+    sigma_1 = 0.08       C_4 <= 1.4845   c_1 >= 0.0509   (xi* = 0.6703; monotone branch: True)
+    sigma_1 = 0.05       C_4 <= 1.4548   c_1 >= 0.1404   (xi* = 0.6834; monotone branch: True)
+    sigma_1 = 0.02       C_4 <= 1.4265   c_1 >= 0.2401   (xi* = 0.6973; monotone branch: True)
+    sigma_1 = 0.01       C_4 <= 1.4173   c_1 >= 0.2806   (xi* = 0.7022; monotone branch: True)
+    sigma_1 = 0.001      C_4 <= 1.4092   c_1 >= 0.3342   (xi* = 0.7066; monotone branch: True)
+    sigma_1 = 0.0001     C_4 <= 1.4084   c_1 >= 0.3478   (xi* = 0.7071; monotone branch: True)
+    sigma_1 = 1e-06      C_4 <= 1.4084   c_1 >= 0.3530   (xi* = 0.7071; monotone branch: True)
+    sigma_1 = 1e-08      C_4 <= 1.4084   c_1 >= 0.3535   (xi* = 0.7071; monotone branch: True)
+    limit sigma_1 -> 0:  c_1 -> 1/(2 sqrt 2) = 0.35355
+(6) absolute forms of (D2) and of the kick, sigma <= 1/10:
+    pure states: |R'_W| <= 0.9058 sigma^2 ;   |N_Moyal - (K20 calA + K11 calB)/sigma^2| <= 0.3712 sigma^2
+    all states : |R'_W| <= 1.1766 sigma^2 ;   |N_Moyal - (K20 calA + K11 calB)/sigma^2| <= 0.4582 sigma^2
+(7) Corollary (nearly pure states, 1 - J <= delta_0 sigma):  g_Q >= c for all sigma <= sigma_1
+    delta_0 = 0.05  sigma_1 = 0.01  :  c >= 0.2400  (monotone branch: True)
+    delta_0 = 0.1   sigma_1 = 0.01  :  c >= 0.2107  (monotone branch: True)
+    delta_0 = 0.1   sigma_1 = 0.001 :  c >= 0.2810  (monotone branch: True)
+    delta_0 = 0.2   sigma_1 = 0.001 :  c >= 0.2379  (monotone branch: True)
+ALL CLAIMS HOLD

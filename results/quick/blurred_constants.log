@@ -1,0 +1,11 @@
+main term: c_X in [0.136294862558, 0.136294862558]  (>= 0.13629: True);  case 1: [0.249376558603, 0.249376558603] >= c_X: True;  case 2: [45.9849301464, 45.9849301464] >= c_X: True
+outer, uniform in eta: delta_out <= [0.225229464421, 0.225229464421]  (<= 1/4: True)   [E2 [0.141421356237, 0.141421356237], R' [0.0090897581017, 0.0090897581017], kick [0.0666700000833, 0.0666700000833] + [0.0080483499985, 0.0080483499985]]
+C' in [2.98917467894, 2.98917467894]
+eta=0     kappa=1      C_o=100      delta_out<=0.15051 | J~0=0.000163 (tau_W=1/13) bracket<=0.24943 [0.1457+0.0000+0.1037] | tau_B=1/40 sigma~0=4.28e-08 sigma0=4.28e-08 J~max<=0.0001627 | c'>=0.06857 C'<=2.9892 | all claims hold
+eta=1/10  kappa=1.11   C_o=123.46   delta_out<=0.15006 | J~0=0.000118 (tau_W=1/13) bracket<=0.24894 [0.1384+0.0018+0.1087] | tau_B=1/40 sigma~0=2.48e-08 sigma0=2.61e-08 J~max<=0.0001179 | c'>=0.06505 C'<=3.0419 | all claims hold
+eta=1/4   kappa=1.33   C_o=177.78   delta_out<=0.15222 | J~0=6.21e-05 (tau_W=1/13) bracket<=0.24985 [0.1223+0.0142+0.1133] | tau_B=1/40 sigma~0=8.85e-09 sigma0=1.02e-08 J~max<=6.21e-05 | c'>=0.05939 C'<=3.1330 | all claims hold
+eta=1/2   kappa=2      C_o=400      delta_out<=0.16365 | J~0=1.01e-05 (tau_W=1/13) bracket<=0.24885 [0.0766+0.0697+0.1025] | tau_B=1/40 sigma~0=6.02e-10 sigma0=8.51e-10 J~max<=1.009e-05 | c'>=0.04849 C'<=3.3357 | all claims hold
+eta=3/4   kappa=4      C_o=1600     delta_out<=0.18514 | J~0=3.13e-07 (tau_W=1/20) bracket<=0.24963 [0.0290+0.1485+0.0721] | tau_B=1/40 sigma~0=4.23e-12 sigma0=8.46e-12 J~max<=3.124e-07 | c'>=0.03429 C'<=3.6823 | all claims hold
+eta=9/10  kappa=10     C_o=10000    delta_out<=0.20290 | J~0=4.14e-09 (tau_W=1/20) bracket<=0.24993 [0.0093+0.1888+0.0519] | tau_B=1/40 sigma~0=8.12e-15 sigma0=2.57e-14 J~max<=4.139e-09 | c'>=0.02168 C'<=4.1405 | all claims hold
+[constants] ALL CLAIMS HOLD
+done in 3s; results in /home/claude/fv/repo/results/quick/blurred/

@@ -1,0 +1,16 @@
+E0  B_jl formula on coherent states, exact (polynomials in a = conj(beta - alpha), b = beta - alpha, times q)
+   sum_k k! C(j,k) C(l,k) d^{j-k} dbar^{l-k} q = a^j b^l q = conj(Psi_l) Psi_j for all j, l <= 6: exact
+sigma = 0.10:  c_A = 0.033217 (sigma/3 = 0.033333)  c_B = 0.016617 (sigma/6 = 0.016667)  [(1-e^{-t^2}) + 2|K_10|/sigma^2]/sigma^2 = 0.33275 (<= 1/3)  R_4 = 0.0846
+   z_c=1.57 ped(r=0.7,th=-0.79,nb=3) + 0.10 squeezed |2>                    J=0.3742 zeta=-0.3374 | X err 0.27 t^4, D err 0.34 t^5 | n2 2e-12 | flux3 0.010 kick3 0.014 | n>=4 0.000 s^3 | Z' -0.214 | R 0.0023 (own zeta 0.0040)
+   z_c=1.57 ped(r=0.7,th=-0.79,nb=3) + 0.10 5 coherent states in a row (sup J=0.3937 zeta=-0.3958 | X err 0.25 t^4, D err 0.34 t^5 | n2 2e-12 | flux3 0.003 kick3 0.003 | n>=4 0.000 s^3 | Z' -0.244 | R 0.0038 (own zeta 0.0068)
+   z_c=3.00 ped(r=0.7,th=-0.79,nb=3) + 0.10 squeezed |2>                    J=0.3742 zeta=-0.3374 | X err 0.12 t^4, D err 0.09 t^5 | n2 3e-14 | flux3 0.407 kick3 0.373 | n>=4 0.002 s^3 | Z' -0.214 | R 0.0304 (own zeta 0.0515)
+   z_c=3.00 ped(r=0.7,th=-0.79,nb=3) + 0.10 5 coherent states in a row (sup J=0.4110 zeta=-0.4035 | X err 0.13 t^4, D err 0.11 t^5 | n2 6e-14 | flux3 0.441 kick3 0.444 | n>=4 0.002 s^3 | Z' -0.241 | R 0.0303 (own zeta 0.0511)
+SUMMARY  8 states with q > 0 (0 with filled zeros sharper than the grid: only theorem R tested there)
+   E1  X and D series to order 3 (errors in units of max|B_jl|): X <= 0.29 t^4, D <= 0.46 t^5 (the truncation orders);  n = 0, 1 exact;  n = 2 relative error <= 4.2e-12
+       n = 3:  |flux_3|/(sigma^2 U_3/8) <= 0.441,  |kick_3|/(sigma^2 K_3/16) <= 0.444  (with the state's own sup|Y|);  term-by-term Im-Im bound <= 0.9958;  n >= 4: |rest| <= 0.002 sigma^3
+       power checks: phase (-i)^n instead of i^n: X error >= 9287 x the true truncation error;  kick polynomial 2(1+u)^n instead of P_jl: D error >= 2488 x (both detected)
+   L   lemma A (J): 1.1e-08;  lemma B (both identities and step (a)): 8.1e-06;  lemma D identities: 1.7e-06;  with a term dropped the residual grows by a factor >= 30127 (detected);  zeta/psi(J) <= -0.1249
+       lemma C: |calA|/sqrt(S_p X_2) <= 0.288, |calB|/(sigma J + sqrt(S_p X_V)) <= 0.291;  lemma D sub-bounds (max ratio each): 0.20 0.19 0.75 0.93 0.84 0.97 0.35 0.75 0.30 0.15 0.04 0.05 0.56 0.41
+   I   (i) 0.7028  (ii) 0.9756  (iii) 0.1725   (all <= 1)
+   R   theorem R: |sigma J g_Q - Gamma| / right side <= 0.0304 (psi form), 0.0515 (own zeta);  false version (right side/100): max 5.15 (broken)
+FN VERIFY: ALL PASS, 541 checks, 0 failed   [14 s]

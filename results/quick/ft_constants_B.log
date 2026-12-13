@@ -1,0 +1,41 @@
+fn_constants.py re-checked on loading: all claims hold
+Part 1: one family (fixed kappa) for all 0 < sigma <= sigma_*:   g_Q <= C_1/sqrt(l - C_2) <= C/sqrt(l),   l = ln(1/sigma)
+    kappa  sigma_*   rho1        | Lam >=   eps0 <=  eta_u <=   J_Q <=     delta_Q <=  | C_1 <=   C_2 <=   C <=     sup g_Q <= | Var(z^) <= pi^2
+    1/2    2.3e-08   1756927e-10 | 6.6623  0.0358  0.000640  8.507e-08  0.027716   | 1.25950  4.2632  1.4471  0.34505    | True
+    3/10   2.3e-08   1728173e-10 | 6.1680  0.0458  0.001211  1.270e-07  0.025476   | 1.17064  5.2519  1.3978  0.33331    | True
+    1/5    2.3e-08   1722741e-10 | 5.7657  0.0560  0.001963  1.770e-07  0.023511   | 1.12341  6.0565  1.3874  0.33083    | True
+    1/10   2.3e-08   1741449e-10 | 5.0617  0.0796  0.004342  3.179e-07  0.020081   | 1.07452  7.4644  1.4163  0.33772    | True
+    1/2    1e-06     1264858e-9  | 4.6883  0.0959  0.004638  3.109e-06  0.069122   | 1.31548  4.4389  1.5968  0.42960    | True
+    1/5    1e-06     1262935e-9  | 3.7735  0.1516  0.014638  6.258e-06  0.058065   | 1.17602  6.2685  1.5912  0.42808    | True
+    1/5    1e-12     9676948e-13 | 10.9476  0.0042  0.000011  1.060e-11  0.002053   | 1.09771  5.7359  1.2332  0.23460    | True
+    1/10   1e-30     7283957e-22 | 31.2618  0.0000  0.000000  3.429e-29  0.000840   | 1.04969  6.5541  1.1034  0.13276    | True
+    1/20   1e-100    5239168e-57 | 111.4886  0.0000  0.000000  1.265e-98  0.000608   | 1.02532  7.2813  1.0420  0.06867    | True
+    [ok] kappa = 1/2, every 0 < sigma <= 2.3e-8:  g_Q <= 1.2595/sqrt(l - 4.264) <= 1.448/sqrt(l),  sup g_Q <= 0.3451 < 0.3530
+    [ok] kappa = 1/5, every 0 < sigma <= 2.3e-8:  g_Q <= 1.1235/sqrt(l - 6.057) <= 1.388/sqrt(l),  sup g_Q <= 0.3309 < 0.3530     (Theorem 9 now: 3.63/sqrt(l))
+    [ok] every state of the table satisfies (H2): Var(z^) <= pi^2
+Part 2: single widths, kappa chosen for each (two digits)
+    sigma     kappa  | Lam >=    J_Q <=     eta_u <=   delta_Q <=  | g_Q <=    g_Q sqrt(l) <=  | Theorem 9 (Table I) now
+    1e-06     3/10   | 4.1849   4.564e-06  0.008897   0.063217    | 0.4228    1.5714          | -
+    1e-07     23/100 | 5.1355   6.400e-07  0.003606   0.034469    | 0.3593    1.4424          | -
+    2.3e-08   1/5    | 5.7657   1.770e-07  0.001963   0.023511    | 0.3309    1.3874          | 0.8625
+    1e-08     19/100 | 6.1490   8.330e-08  0.001348   0.019029    | 0.3175    1.3624          | 0.8108
+    1e-10     7/50   | 8.2298   1.280e-09  0.000175   0.005849    | 0.2648    1.2705          | -
+    1e-12     11/100 | 10.3553   1.802e-11  0.000022   0.001808    | 0.2320    1.2192          | 0.4879
+    1e-16     7/100  | 14.6036   3.302e-15  0.000000   0.000713    | 0.1916    1.1626          | 0.3615
+    1e-20     1/20   | 18.9421   5.216e-19  0.000000   0.000608    | 0.1666    1.1305          | 0.2959
+    1e-24     1/25   | 23.3791   7.209e-23  0.000000   0.000546    | 0.1493    1.1093          | 0.2550
+    1e-50     1/25   | 53.5198   1.091e-48  0.000000   0.000546    | 0.0987    1.0583          | 0.1525
+    1e-100    1/25   | 111.2674   1.573e-98  0.000000   0.000546    | 0.0684    1.0380          | 0.1007
+    [ok] sigma = 2.3e-8: g_Q <= 0.3309;  sigma = 1e-8: g_Q <= 0.3175;  sigma = 1e-12: g_Q <= 0.2320;  sigma = 1e-20: g_Q <= 0.1666;  sigma = 1e-100: g_Q <= 0.0684
+    [ok] sigma = 1e-8: g_Q sqrt(l) <= 1.363;  sigma = 1e-20: 1.131;  sigma = 1e-100: 1.038
+Part 3: the coarsest width below the bound 0.3530 of every pure state (Theorem 8, sigma <= 1e-6)
+    sigma_c = 7.4e-08 (kappa = 23/100):  sup over 0 < sigma <= sigma_c of g_Q <= 0.35286;  C_1 <= 1.1482, C_2 <= 5.8321
+    [ok] for every 0 < sigma <= 7.4e-8 the state with kappa = 23/100 has g_Q < 0.3530, and Var(z^) <= pi^2
+    [ok] sigma_c <= 1e-6 (the range of the pure-state bound 0.3530)
+Part 4: the asymptotic constant.  For fixed kappa, C_1 -> sqrt(1 + kappa) as the range shrinks (eta_u, delta_Q -> 0), and C_2/l -> 0
+    kappa = 1/10    sigma <= 1e-30    C_1 <= 1.049690  (sqrt(1 + kappa) = 1.048809),  C_2 <= 6.555,  g_Q sqrt(l) <= 1.1034 on the range
+    kappa = 1/100   sigma <= 1e-100   C_1 <= 1.005267  (sqrt(1 + kappa) = 1.004988),  C_2 <= 10.488,  g_Q sqrt(l) <= 1.0290 on the range
+    kappa = 1/1000  sigma <= 1e-300   C_1 <= 1.000588  (sqrt(1 + kappa) = 1.000500),  C_2 <= 14.527,  g_Q sqrt(l) <= 1.0113 on the range
+    kappa = 1/10000 sigma <= 1e-900   C_1 <= 1.000078  (sqrt(1 + kappa) = 1.000050),  C_2 <= 18.576,  g_Q sqrt(l) <= 1.0046 on the range
+    [ok] kappa = 1/100, sigma <= 1e-100: g_Q sqrt(l) <= 1.07;  kappa = 1/10000, sigma <= 1e-900: g_Q sqrt(l) <= 1.011   (limit: sqrt(1 + kappa); infimum over kappa: 1)
+ALL FT-B CONSTANT CLAIMS HOLD

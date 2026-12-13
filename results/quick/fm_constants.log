@@ -1,0 +1,52 @@
+Stage FM constants (interval arithmetic)
+(0) constants of earlier stages
+    Z_1 <= 4.036228,  c_O <= 0.97366,  C_D(sigma <= 1/100) <= 1.47822
+    [ok] c_O <= 0.9737 and C_D <= 1.4783 (theorem O of FK, with the erratum of FK for C_D)
+    [ok] f_O(25) >= 0.5414
+(1) theorem Z':  psi(J) <= psibar(J0) for J <= J0
+    J0 = 1e-08    psibar = 0.000189 at X = 0.00042   psibar/sqrt(J0) = 1.8857
+    J0 = 1e-06    psibar = 0.001887 at X = 0.00424   psibar/sqrt(J0) = 1.8867
+    J0 = 0.0001   psibar = 0.018962 at X = 0.04243   psibar/sqrt(J0) = 1.8962
+    J0 = 0.01     psibar = 0.199328 at X = 0.42426   psibar/sqrt(J0) = 1.9933
+    J0 = 0.1      psibar = 0.705869 at X = 1.20748   psibar/sqrt(J0) = 2.2322
+    J0 = 1        psibar = 3.036185 at X = 3.48000   psibar/sqrt(J0) = 3.0362
+    [ok] psibar(1e-4) <= 1.9 sqrt(1e-4)  (the leading behaviour is (4 sqrt2/3) sqrt J = 1.8857 sqrt J)
+    [ok] psibar(1) <= 3.0362  (pure states: theorem Z of FI, Z_1 <= 4.0362)
+    [ok] closed form psi(J) <= c sqrt(J)/(1 - c sqrt(J)), c = 4 sqrt2/3 = 1.8856 (J <= 1/18): consistent with the certified psibar at 7 values of J
+(2)-(5) the inside bracket b(J0, sigma0)
+  theorem K(d): FK's corner, sigma <= 2.3e-8, Gamma < 25 sigma^2:   J < J0 = 1.35249e-04
+    J0 = 1.35249e-04, sigma <= 2.3e-08:  psibar = 0.022072 (X = 0.04934; psibar/sqrt(J0) = 1.8979)  x_V = 0.022343  x_2 = 0.022478  Xi = 0.08734
+       y_30 = 0.02849  y_21 = 0.02268  y_12 = 0.02275  k_30 = 2.0000  k_21 = 0.6667  U_3 = 0.03221  K_3 = 0.03413  r_3 = 0.00616
+       alpha >= 0.050661  R_4 <= 1.850e-08  x = 0.38806  rho = 0.12270   =>   b <= 0.53725,  1 - b >= 0.46275
+       f_O(25) >= 0.54141   =>   c = min(f_O, 1 - b) c_a >= 0.009024
+  balanced split, sigma <= 2.3e-8, Gamma < 21 sigma^2:   J < J0 = 1.13609e-04
+    J0 = 1.13609e-04, sigma <= 2.3e-08:  psibar = 0.020219 (X = 0.04522; psibar/sqrt(J0) = 1.8969)  x_V = 0.020446  x_2 = 0.020559  Xi = 0.08354
+       y_30 = 0.02611  y_21 = 0.02073  y_12 = 0.02079  k_30 = 2.0000  k_21 = 0.6667  U_3 = 0.02946  K_3 = 0.03124  r_3 = 0.00564
+       alpha >= 0.050661  R_4 <= 1.850e-08  x = 0.37117  rho = 0.11217   =>   b <= 0.50976,  1 - b >= 0.49024
+       f_O(21) >= 0.49276   =>   c = min(f_O, 1 - b) c_a >= 0.009560
+  sigma <= 1e-8, Gamma < 25 sigma^2:   J < J0 = 5.99565e-05
+    J0 = 5.99565e-05, sigma <= 1e-08:  psibar = 0.014664 (X = 0.03285; psibar/sqrt(J0) = 1.8938)  x_V = 0.014784  x_2 = 0.014844  Xi = 0.07101
+       y_30 = 0.01897  y_21 = 0.01493  y_12 = 0.01496  k_30 = 2.0000  k_21 = 0.6667  U_3 = 0.02127  K_3 = 0.02261  r_3 = 0.00407
+       alpha >= 0.050661  R_4 <= 8.042e-09  x = 0.31549  rho = 0.08087   =>   b <= 0.42191,  1 - b >= 0.57809
+       f_O(25) >= 0.54141   =>   c = min(f_O, 1 - b) c_a >= 0.010557
+    [ok] theorem K(d):  sigma <= 2.3e-8 and Gamma < 25 sigma^2  =>  J < 1.36e-4 and |sigma J g_Q - Gamma| <= 0.538 Gamma;  c = 0.462 x 0.0195 >= 0.0090
+    [ok] balanced split gam = 21:  b <= 0.5105, f_O(21) >= 0.4927  =>  all density operators with (H2), sigma <= 2.3e-8:  g_Q >= 0.0095/sqrt(l + 3.45)
+    [ok] sigma <= 1e-8:  1 - b >= f_O(25) >= 0.5414  =>  g_Q >= 0.0105/sqrt(l + 3.45) for all density operators with (H2)
+    [ok] sigma sqrt(ln(1/sigma) + C_a) is increasing on (0, 1):  2 l + 2 C_a - 1 > 0
+(6) the inside theorem by itself:  J <= J0, sigma <= sigma_1, (H2)  =>  |sigma J g_Q - Gamma| <= b Gamma
+    sigma <= 2.3e-08   J0=1e-06: b<=0.136   J0=1e-05: b<=0.254   J0=0.0001: b<=0.491   J0=0.0003: b<=0.687   J0=0.001: b<=1.020
+    sigma <= 0.0001    J0=1e-06: b<=0.138   J0=1e-05: b<=0.255   J0=0.0001: b<=0.492   J0=0.0003: b<=0.688   J0=0.001: b<=1.021
+    sigma <= 0.001     J0=1e-06: b<=0.149   J0=1e-05: b<=0.266   J0=0.0001: b<=0.503   J0=0.0003: b<=0.700   J0=0.001: b<=1.033
+    sigma <= 0.01      J0=1e-06: b<=0.273   J0=1e-05: b<=0.387   J0=0.0001: b<=0.623   J0=0.0003: b<=0.821   J0=0.001: b<=1.157
+    [ok] b(1e-4, 2.3e-8) <= 0.492 and b(1e-5, 1e-3) <= 0.267
+(7) theorem R (all density operators, sigma <= 1/10):  |sigma J g_Q - Gamma| <= sigma Xi(J) sqrt(S_p) + sigma^2 [5J/12 + r_3(J, sigma) + R_4(sigma)]
+    sigma <= 0.1       R_4 <= 8.8172e-02   (C_3 of FI = 1.4336: the n = 3 part, now relative, was 1.3455)
+    sigma <= 0.01      R_4 <= 8.1150e-03   (C_3 of FI = 1.3115: the n = 3 part, now relative, was 1.3034)
+    sigma <= 2.3e-08   R_4 <= 1.8497e-08   (C_3 of FI = 1.2989: the n = 3 part, now relative, was 1.2989)
+    [ok] R_4(1/10) <= 0.0883,  R_4(1/100) <= 0.0082,  R_4(2.3e-8) <= 2e-8
+    J <= 0.0001  (sigma <= 1/10):  Xi <= 0.0809   r_3 <= 0.0055
+    J <= 0.01    (sigma <= 1/10):  Xi <= 0.2767   r_3 <= 0.0640
+    J <= 0.1     (sigma <= 1/10):  Xi <= 0.5723   r_3 <= 0.2719
+    J <= 1       (sigma <= 1/10):  Xi <= 1.0324   r_3 <= 1.3535
+    [ok] at J = 1 theorem R is weaker than theorem O only through sqrt(x_V) (Xi(1) <= 1.033 vs c_O = 0.9737): theorem O is kept for the outside
+ALL CLAIMS HOLD

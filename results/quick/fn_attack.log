@@ -1,0 +1,45 @@
+F1  lattice mixtures of displaced copies of one pure state (periodic cell, exact folding)
+   validation: lattice of coherent states (classical ripple, closed form J = sum over harmonics) and the two routes to zeta
+      coherent lattice a = 0.8: J = 2.485686e-12 (log formula 2.485686e-12), zeta = +3.584644e-11 (log formula +3.584671e-11)
+      coherent lattice a = 1.2: J = 3.053394e-05 (log formula 3.053394e-05), zeta = +1.787424e-04 (log formula +1.787424e-04)
+   lattice of cat [1.5, 0.4, 0.0], a=0.90, ratio 1.0                          J=4.517e-06 zeta=+5.0524e-05 zeta/psi=+0.0126 Z'=1.0000 zeta/sqrtJ=+0.024 zeta/(J(1+ln1/J))=+0.840
+   lattice of squeezed Fock [2, 0.8, 0.2], a=0.90, ratio 1.0                  J=8.290e-06 zeta=+9.2719e-05 zeta/psi=+0.0171 Z'=1.0000 zeta/sqrtJ=+0.032 zeta/(J(1+ln1/J))=+0.881
+   lattice of three coherent [1.3, 0.5, 1.0], a=0.90, ratio 1.0               J=3.965e-06 zeta=+4.4349e-05 zeta/psi=+0.0118 Z'=1.0000 zeta/sqrtJ=+0.022 zeta/(J(1+ln1/J))=+0.832
+   lattice of |0> + |N> [4, 0.0], a=0.90, ratio 1.0                           J=9.372e-06 zeta=+1.0482e-04 zeta/psi=+0.0181 Z'=1.0000 zeta/sqrtJ=+0.034 zeta/(J(1+ln1/J))=+0.889
+   optimization at fixed J = J_t (lattice period set by bisection; at fixed J, maximizing zeta/psi and zeta/(J(1+ln1/J)) is the same)
+   OPT lattice of cat [1.23,0.08,0.55], a=1.314, ratio 1.0 (J=0.01)           J=9.959e-03 zeta=+4.7003e-02 zeta/psi=+0.2364 Z'=0.9909 zeta/sqrtJ=+0.471 zeta/(J(1+ln1/J))=+0.841
+   OPT lattice of cat [1.69,0.01,0.49], a=0.951, ratio 1.0 (J=0.0001)         J=9.986e-05 zeta=+9.8960e-04 zeta/psi=+0.0522 Z'=0.9999 zeta/sqrtJ=+0.099 zeta/(J(1+ln1/J))=+0.970
+      [26 s]
+F2  radial states that are not thermal (FN's own streaming radial engine)
+   check thermal(9) J = 0.1000000000 (exact 0.1)  zeta = -0.1000000000 (exact -0.1; log formula -0.1000000000)
+   check |1>        J = 1.0000000000 (exact 1.0)  zeta = +0.0000000000 (exact +0.0; log formula -0.0000000000)
+   check |3> (triple zero: Psi_1(0) = 0) J = 1.0000000000 (exact 1.0)  zeta = -1.0000000000 (exact -1.0; log formula -1.0000000000)
+   uniform Fock band n in [0, 100]                                            J=9.174e-02 zeta=-1.1155e-01 zeta/psi=-0.1662 Z'=0.9083 zeta/sqrtJ=-0.368 zeta/(J(1+ln1/J))=-0.359
+   uniform Fock band n in [0, 100] + 1%% thermal floor                        J=8.763e-02 zeta=-9.5291e-02 zeta/psi=-0.1457 Z'=0.9124 zeta/sqrtJ=-0.322 zeta/(J(1+ln1/J))=-0.317
+   uniform Fock band n in [0, 1000]                                           J=2.874e-02 zeta=-3.5069e-02 zeta/psi=-0.1000 Z'=0.9713 zeta/sqrtJ=-0.207 zeta/(J(1+ln1/J))=-0.268
+   uniform Fock band n in [0, 1000] + 1%% thermal floor                       J=2.739e-02 zeta=-2.9630e-02 zeta/psi=-0.0868 Z'=0.9726 zeta/sqrtJ=-0.179 zeta/(J(1+ln1/J))=-0.235
+   optimization of the photon-number profile (8 knots on [0, N])
+   OPT photon-number profile on [0, 200] (J<=0.01, psi)                       J=4.559e-02 zeta=-4.5562e-02 zeta/psi=-0.1008 Z'=0.9544 zeta/sqrtJ=-0.213 zeta/(J(1+ln1/J))=-0.244
+   OPT photon-number profile on [0, 200] (J<=0.01, log)                       J=3.498e-02 zeta=-3.4216e-02 zeta/psi=-0.0876 Z'=0.9650 zeta/sqrtJ=-0.183 zeta/(J(1+ln1/J))=-0.225
+      [53 s]
+F3  thermal pedestal + eps x (new components with zeros), log formulas on a local box
+   validation against the radial tool: thermal(nbar) + eps |1> (local box; component |1> = squeezed Fock with n = 1, r = 0)
+      nbar=100 eps=0.1: J 5.95844769e-02 (radial 5.95844769e-02)  zeta +2.30569973e-02 (radial +2.30569973e-02)  dev 5.8e-16
+      nbar=1e+06 eps=0.001: J 9.66686298e-04 (radial 9.66705942e-04)  zeta +1.06364220e-04 (radial +1.06423215e-04)  dev 6.1e-05
+      nbar=1e+09 eps=0.01: J 9.99576871e-03 (radial 9.99983802e-03)  zeta -1.06865416e-05 (radial +1.52349939e-06)  dev 1.2e-03
+   thermal(10000) + 0.01 x random superposition                               J=8.554e-03 zeta=+4.8297e-04 zeta/psi=+0.0026 Z'=0.9915 zeta/sqrtJ=+0.005 zeta/(J(1+ln1/J))=+0.010
+   thermal(1e+08) + 0.01 x random superposition                               J=1.000e-02 zeta=-2.3581e-03 zeta/psi=-0.0118 Z'=0.9900 zeta/sqrtJ=-0.024 zeta/(J(1+ln1/J))=-0.042
+   thermal(10000) + 0.01 x squeezed |3>                                       J=7.897e-03 zeta=+2.5971e-03 zeta/psi=+0.0148 Z'=0.9921 zeta/sqrtJ=+0.029 zeta/(J(1+ln1/J))=+0.056
+   thermal(1e+08) + 0.01 x squeezed |3>                                       J=9.997e-03 zeta=-6.0895e-05 zeta/psi=-0.0003 Z'=0.9900 zeta/sqrtJ=-0.001 zeta/(J(1+ln1/J))=-0.001
+   thermal(10000) + 0.01 x row of 6 coherent states                           J=7.817e-03 zeta=-2.4997e-03 zeta/psi=-0.0143 Z'=0.9922 zeta/sqrtJ=-0.028 zeta/(J(1+ln1/J))=-0.055
+   thermal(1e+08) + 0.01 x row of 6 coherent states                           J=9.998e-03 zeta=-9.0446e-03 zeta/psi=-0.0454 Z'=0.9900 zeta/sqrtJ=-0.090 zeta/(J(1+ln1/J))=-0.161
+SUMMARY  35 states
+    3.0e-01 < J <= 1.0e+00  (  6): max zeta/psi = -0.2618 [Gaussian-in-n band n0=100, width 10];  max zeta/(J(1+ln1/J)) = -0.556 [uniform Fock band n in [50, 100]];  max Z' lhs/X = 0.69725
+    1.0e-02 < J <= 3.0e-01  ( 15): max zeta/psi = +0.4619 [lattice of |0> + |N> [4, 0.0], a=1.60, ratio 1];  max zeta/(J(1+ln1/J)) = +0.964 [lattice of |0> + |N> [4, 0.0], a=1.60, ratio 1];  max Z' lhs/X = 0.98902
+    1.4e-04 < J <= 1.0e-02  (  9): max zeta/psi = +0.2364 [OPT lattice of cat [1.23,0.08,0.55], a=1.314, ];  max zeta/(J(1+ln1/J)) = +0.841 [OPT lattice of cat [1.23,0.08,0.55], a=1.314, ];  max Z' lhs/X = 0.99984
+    1.0e-06 < J <= 1.4e-04  (  5): max zeta/psi = +0.0522 [OPT lattice of cat [1.69,0.01,0.49], a=0.951, ];  max zeta/(J(1+ln1/J)) = +0.970 [OPT lattice of cat [1.69,0.01,0.49], a=0.951, ];  max Z' lhs/X = 1.00000
+   theorem Z':  max zeta/psi(J) = 0.4619,  max [S_0 Z_0 + S_1 Z_1]/X = 1.00000   -> NOT BROKEN
+   corner range J < 1.4e-4 (5 states):  max zeta/psi = 0.0522;  max zeta/(J(1+ln1/J)) = 0.970
+   conjecture H0':  max zeta/(J(1+ln 1/J)) over all states = 0.970   (FM: 1.28 overall, 1.13 for J < 1e-2)
+   power checks:  false "zeta <= 0.3 sqrt J" broken by 4 states;  false "S_0 Z_0 + 2 S_1 Z_1 <= X" by 28;  false "zeta <= 0.5 J(1+ln1/J)" by 9
+FN ATTACK: theorem Z' not broken; power checks detected   [56 s]

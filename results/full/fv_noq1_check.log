@@ -1,0 +1,298 @@
+Part 1 (H1): mixtures of coherent states with a heavy-tailed momentum; sharp cut of the mixing measure at |p| <= R
+  H1 cauchy tail, tanh curve, sigma = 0.3, eta = 0.001
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.8299012  0.1803721  1.5501944  0.1342094  -0.2211030   1.5561409   | 1.8555      3.5617    
+    16     3.961e-02   | 0.8151630  0.1924071  1.5252359  0.1266327  -0.2119892   1.5309373   | 2.2408      4.6239    
+    32     1.982e-02   | 0.8085166  0.1983482  1.5140674  0.1235872  -0.2077044   1.5196534   | 2.6451      5.7166    
+    64     9.957e-03   | 0.8053455  0.2013101  1.5087601  0.1222261  -0.2056167   1.5142901   | 3.0646      6.8381    
+    128    4.974e-03   | 0.8038017  0.2027836  1.5061817  0.1215862  -0.2045896   1.5116840   | 3.4926      7.9760    
+    256    2.489e-03   | 0.8030390  0.2035195  1.5049090  0.1212758  -0.2040794   1.5103976   | 3.9264      9.1261    
+    512    1.244e-03   | 0.8026601  0.2038869  1.5042773  0.1211230  -0.2038254   1.5097591   | 4.3633      10.2830   
+    1024   6.221e-04   | 0.8024713  0.2040706  1.5039625  0.1210472  -0.2036986   1.5094408   | 4.8021      11.4443   
+    increment of sigma J g_Q per added mass, step by step:  0.6363  0.5692  0.5386  0.524  0.5168  0.5133  0.5116
+    increment of W1 = E|Y|   per added mass, step by step:  9.726  20.4  42.13  86.05  174.3  351.2  705.4
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.49  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 1.00  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 cauchy tail, tanh curve + ripple, sigma = 0.3, eta = 0.001
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.7242677  0.2691793  1.3694296  0.1913687  -0.1520065   1.3729977   | 1.9041      3.1428    
+    16     3.961e-02   | 0.7129246  0.2765947  1.3501948  0.1885170  -0.1459803   1.3536646   | 2.2875      4.0412    
+    32     1.982e-02   | 0.7078449  0.2803344  1.3416275  0.1876542  -0.1431105   1.3450450   | 2.6910      4.9659    
+    64     9.957e-03   | 0.7054447  0.2822311  1.3375738  0.1873626  -0.1416785   1.3409611   | 3.1101      5.9141    
+    128    4.974e-03   | 0.7042852  0.2831858  1.3356183  0.1872192  -0.1409678   1.3389886   | 3.5378      6.8806    
+    256    2.489e-03   | 0.7037120  0.2836626  1.3346527  0.1871575  -0.1406154   1.3380147   | 3.9715      7.8565    
+    512    1.244e-03   | 0.7034274  0.2839008  1.3341741  0.1871266  -0.1404405   1.3375319   | 4.4083      8.8389    
+    1024   6.221e-04   | 0.7032855  0.2840199  1.3339356  0.1871116  -0.1403531   1.3372914   | 4.8471      9.8251    
+    increment of sigma J g_Q per added mass, step by step:  0.4881  0.4348  0.4101  0.3966  0.3913  0.3881  0.3867
+    increment of W1 = E|Y|   per added mass, step by step:  9.681  20.35  42.09  86.01  174.2  351.1  705.4
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.47  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 0.99  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 student tail, tanh curve, sigma = 0.3, eta = 0.001
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.8102974  0.1994136  1.5190092  0.1228832  -0.2096686   1.5248214   | 2.0520      4.1338    
+    16     6.780e-02   | 0.7841309  0.2215788  1.4747134  0.1102803  -0.1930801   1.4800658   | 2.7931      6.1735    
+    32     4.780e-02   | 0.7685825  0.2357521  1.4485593  0.1035215  -0.1828790   1.4536288   | 3.8442      9.0095    
+    64     3.391e-02   | 0.7586890  0.2451092  1.4319734  0.0994674  -0.1762717   1.4368598   | 5.3411      13.0073   
+    128    2.395e-02   | 0.7521812  0.2513802  1.4210829  0.0968853  -0.1718858   1.4258477   | 7.4607      18.6392   
+    256    1.695e-02   | 0.7477890  0.2556528  1.4137394  0.0951718  -0.1689118   1.4184218   | 10.4637     26.5988   
+    512    1.198e-02   | 0.7447820  0.2585920  1.4087141  0.0940090  -0.1668709   1.4133399   | 14.7117     37.8451   
+    1024   8.473e-03   | 0.7427013  0.2606307  1.4052378  0.0932079  -0.1654571   1.4098244   | 20.7219     53.7476   
+    increment of sigma J g_Q per added mass, step by step:  0.6601  0.5531  0.4945  0.4598  0.4382  0.4242  0.4149
+    increment of W1 = E|Y|   per added mass, step by step:  10.93  21.99  44.14  88.5  177.2  354.6  709.4
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.68  IsF 0.69  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.98  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 student tail, tanh curve + ripple, sigma = 0.3, eta = 0.001
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.7114374  0.2801792  1.3492671  0.1881448  -0.1454752   1.3527209   | 2.1002      3.6207    
+    16     6.780e-02   | 0.6912599  0.2941219  1.3150080  0.1837476  -0.1343030   1.3182537   | 2.8380      5.3491    
+    32     4.780e-02   | 0.6793176  0.3031617  1.2948307  0.1819630  -0.1273838   1.2979410   | 3.8868      7.7533    
+    64     3.391e-02   | 0.6717785  0.3092128  1.2820698  0.1811849  -0.1228056   1.2850797   | 5.3823      11.1354   
+    128    2.395e-02   | 0.6668582  0.3133137  1.2737484  0.1806510  -0.1197391   1.2766833   | 7.5009      15.9204   
+    256    1.695e-02   | 0.6635349  0.3161075  1.2681329  0.1803443  -0.1176612   1.2710173   | 10.5031     22.6747   
+    512    1.198e-02   | 0.6612596  0.3180300  1.2642953  0.1801310  -0.1162407   1.2671451   | 14.7507     32.2255   
+    1024   8.473e-03   | 0.6596859  0.3193643  1.2616412  0.1799870  -0.1152561   1.2644670   | 20.7605     45.7314   
+    increment of sigma J g_Q per added mass, step by step:  0.5084  0.425  0.3792  0.3506  0.3343  0.3232  0.3161
+    increment of W1 = E|Y|   per added mass, step by step:  10.88  21.94  44.1  88.45  177.1  354.5  709.3
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.65  IsF 0.68  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.97  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 cauchy tail, tanh curve, sigma = 0.3, eta = 0.25
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.6661001  0.1469506  1.2435706  0.1109272  -0.1755629   1.2481884   | 1.8695      3.1926    
+    16     3.961e-02   | 0.6541211  0.1563707  1.2232659  0.1045455  -0.1683225   1.2276895   | 2.2542      4.1441    
+    32     1.982e-02   | 0.6487457  0.1610561  1.2142326  0.1020044  -0.1649194   1.2185659   | 2.6583      5.1228    
+    64     9.957e-03   | 0.6461871  0.1633994  1.2099524  0.1008747  -0.1632615   1.2142419   | 3.0777      6.1275    
+    128    4.974e-03   | 0.6449430  0.1645669  1.2078758  0.1003451  -0.1624459   1.2121439   | 3.5056      7.1468    
+    256    2.489e-03   | 0.6443287  0.1651504  1.2068517  0.1000885  -0.1620408   1.2111091   | 3.9393      8.1771    
+    512    1.244e-03   | 0.6440236  0.1654419  1.2063435  0.0999623  -0.1618391   1.2105955   | 4.3762      9.2134    
+    1024   6.221e-04   | 0.6438716  0.1655876  1.2060902  0.0998997  -0.1617384   1.2103396   | 4.8150      10.2537   
+    increment of sigma J g_Q per added mass, step by step:  0.5176  0.4603  0.4342  0.4218  0.4158  0.4128  0.4113
+    increment of W1 = E|Y|   per added mass, step by step:  9.712  20.38  42.12  86.04  174.3  351.2  705.4
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.49  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 1.00  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 cauchy tail, tanh curve + ripple, sigma = 0.3, eta = 0.25
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.5827911  0.2143654  1.1008834  0.1516863  -0.1223324   1.1037017   | 1.9162      2.8248    
+    16     3.961e-02   | 0.5733573  0.2201180  1.0848092  0.1486403  -0.1174480   1.0875430   | 2.2992      3.6322    
+    32     1.982e-02   | 0.5691511  0.2230516  1.0776925  0.1476272  -0.1151311   1.0803835   | 2.7024      4.4635    
+    64     9.957e-03   | 0.5671663  0.2245455  1.0743343  0.1472464  -0.1139793   1.0770016   | 3.1214      5.3157    
+    128    4.974e-03   | 0.5662102  0.2253009  1.0727194  0.1470652  -0.1134075   1.0753733   | 3.5491      6.1843    
+    256    2.489e-03   | 0.5657376  0.2256783  1.0719222  0.1469828  -0.1131240   1.0745696   | 3.9827      7.0613    
+    512    1.244e-03   | 0.5655030  0.2258671  1.0715273  0.1469419  -0.1129833   1.0741714   | 4.4195      7.9442    
+    1024   6.221e-04   | 0.5653861  0.2259615  1.0713305  0.1469218  -0.1129130   1.0739730   | 4.8584      8.8307    
+    increment of sigma J g_Q per added mass, step by step:  0.408  0.3612  0.3396  0.3274  0.3229  0.3201  0.3188
+    increment of W1 = E|Y|   per added mass, step by step:  9.67  20.34  42.08  86  174.2  351.1  705.4
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.48  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 0.99  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 student tail, tanh curve, sigma = 0.3, eta = 0.25
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.6503148  0.1618465  1.2182441  0.1014180  -0.1663653   1.2227608   | 2.0656      3.7045    
+    16     6.780e-02   | 0.6290882  0.1792664  1.1823090  0.0908474  -0.1531976   1.1864630   | 2.8057      5.5316    
+    32     4.780e-02   | 0.6165264  0.1904703  1.1611938  0.0852271  -0.1451019   1.1651267   | 3.8561      8.0720    
+    64     3.391e-02   | 0.6085495  0.1978863  1.1478361  0.0818721  -0.1398590   1.1516263   | 5.3527      11.6532   
+    128    2.395e-02   | 0.6033079  0.2028627  1.1390763  0.0797409  -0.1363788   1.1427720   | 7.4720      16.6984   
+    256    1.695e-02   | 0.5997721  0.2062554  1.1331732  0.0783286  -0.1340192   1.1368049   | 10.4747     23.8287   
+    512    1.198e-02   | 0.5973520  0.2085900  1.1291349  0.0773709  -0.1323998   1.1327228   | 14.7226     33.9032   
+    1024   8.473e-03   | 0.5956776  0.2102095  1.1263418  0.0767114  -0.1312780   1.1298993   | 20.7327     48.1488   
+    increment of sigma J g_Q per added mass, step by step:  0.5354  0.4464  0.3981  0.3697  0.3521  0.3407  0.3332
+    increment of W1 = E|Y|   per added mass, step by step:  10.92  21.98  44.13  88.48  177.2  354.6  709.4
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.68  IsF 0.69  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.98  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 student tail, tanh curve + ripple, sigma = 0.3, eta = 0.25
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.5719070  0.2231816  1.0835585  0.1480476  -0.1168352   1.0862865   | 2.1120      3.2539    
+    16     6.780e-02   | 0.5551853  0.2340503  1.0550614  0.1432454  -0.1078121   1.0576152   | 2.8489      4.8071    
+    32     4.780e-02   | 0.5453250  0.2411566  1.0383623  0.1410932  -0.1022403   1.0408060   | 3.8971      6.9683    
+    64     3.391e-02   | 0.5391053  0.2459263  1.0278225  0.1400231  -0.0985667   1.0301878   | 5.3923      10.0085   
+    128    2.395e-02   | 0.5350569  0.2491727  1.0209704  0.1393239  -0.0961047   1.0232764   | 7.5106      14.3087   
+    256    1.695e-02   | 0.5323225  0.2513846  1.0163471  0.1388933  -0.0944376   1.0186136   | 10.5127     20.3791   
+    512    1.198e-02   | 0.5304516  0.2529081  1.0131893  0.1385971  -0.0932972   1.0154286   | 14.7601     28.9631   
+    1024   8.473e-03   | 0.5291577  0.2539657  1.0110058  0.1383953  -0.0925069   1.0132262   | 20.7699     41.1017   
+    increment of sigma J g_Q per added mass, step by step:  0.4229  0.3517  0.3131  0.2886  0.2751  0.2659  0.2599
+    increment of W1 = E|Y|   per added mass, step by step:  10.87  21.93  44.09  88.44  177.1  354.5  709.3
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.66  IsF 0.68  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.97  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 cauchy tail, tanh curve, sigma = 0.3, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.5561173  0.1245041  1.0376917  0.0951352  -0.1447896   1.0412177   | 1.8831      2.9219    
+    16     3.961e-02   | 0.5460042  0.1321818  1.0205380  0.0895808  -0.1388087   1.0239059   | 2.2672      3.7909    
+    32     1.982e-02   | 0.5414866  0.1360286  1.0129474  0.0873857  -0.1360001   1.0162443   | 2.6711      4.6849    
+    64     9.957e-03   | 0.5393410  0.1379584  1.0093602  0.0864136  -0.1346325   1.0126232   | 3.0903      5.6026    
+    128    4.974e-03   | 0.5382989  0.1389213  1.0076221  0.0859590  -0.1339598   1.0108687   | 3.5182      6.5338    
+    256    2.489e-03   | 0.5377845  0.1394028  1.0067654  0.0857389  -0.1336257   1.0100038   | 3.9519      7.4749    
+    512    1.244e-03   | 0.5375292  0.1396434  1.0063404  0.0856308  -0.1334593   1.0095748   | 4.3888      8.4216    
+    1024   6.221e-04   | 0.5374020  0.1397637  1.0061287  0.0855771  -0.1333763   1.0093611   | 4.8276      9.3719    
+    increment of sigma J g_Q per added mass, step by step:  0.4371  0.3865  0.3637  0.3528  0.3475  0.3449  0.3436
+    increment of W1 = E|Y|   per added mass, step by step:  9.699  20.37  42.11  86.03  174.3  351.2  705.4
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.49  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 0.99  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 cauchy tail, tanh curve + ripple, sigma = 0.3, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.4878137  0.1777355  0.9205851  0.1254372  -0.1021087   0.9226971   | 1.9282      2.5922    
+    16     3.961e-02   | 0.4796732  0.1823762  0.9066604  0.1223286  -0.0980035   0.9087013   | 2.3107      3.3318    
+    32     1.982e-02   | 0.4760576  0.1847698  0.9005270  0.1212431  -0.0960633   0.9025346   | 2.7137      4.0936    
+    64     9.957e-03   | 0.4743535  0.1859934  0.8976389  0.1208146  -0.0951019   0.8996288   | 3.1326      4.8747    
+    128    4.974e-03   | 0.4735343  0.1866147  0.8962537  0.1206134  -0.0946246   0.8982335   | 3.5603      5.6706    
+    256    2.489e-03   | 0.4731295  0.1869253  0.8955700  0.1205198  -0.0943882   0.8975450   | 3.9938      6.4742    
+    512    1.244e-03   | 0.4729287  0.1870808  0.8952316  0.1204734  -0.0942707   0.8972041   | 4.4306      7.2834    
+    1024   6.221e-04   | 0.4728286  0.1871586  0.8950630  0.1204505  -0.0942121   0.8970343   | 4.8695      8.0957    
+    increment of sigma J g_Q per added mass, step by step:  0.3534  0.3111  0.2918  0.2806  0.2766  0.274  0.2729
+    increment of W1 = E|Y|   per added mass, step by step:  9.658  20.33  42.07  85.99  174.2  351.1  705.3
+    ratio of successive increments (last three steps):   A 0.50  B 0.50  Gamma 0.50  Sp 0.48  IsF 0.50  sJg 0.50   | wrong versions:  M1 1.01  W2 1.01
+    growth per step of the increment per added mass:     A 0.99  B 1.00  Gamma 0.99  Sp 0.99  IsF 1.00  sJg 0.99   | wrong versions:  M1 2.01  W2 2.01
+    the same for the largest of the six increments:      0.99
+  H1 student tail, tanh curve, sigma = 0.3, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.5428980  0.1366147  1.0163153  0.0868682  -0.1371287   1.0197830   | 2.0788      3.3889    
+    16     6.780e-02   | 0.5250098  0.1508707  0.9860360  0.0776989  -0.1262617   0.9892117   | 2.8179      5.0576    
+    32     4.780e-02   | 0.5144632  0.1600912  0.9683233  0.0728570  -0.1195852   0.9713256   | 3.8677      7.3781    
+    64     3.391e-02   | 0.5077783  0.1662094  0.9571431  0.0699775  -0.1152629   0.9600350   | 5.3639      10.6494   
+    128    2.395e-02   | 0.5033898  0.1703198  0.9498195  0.0681521  -0.1123943   0.9526389   | 7.4829      15.2581   
+    256    1.695e-02   | 0.5004309  0.1731236  0.9448872  0.0669437  -0.1104495   0.9476576   | 10.4855     21.7716   
+    512    1.198e-02   | 0.4984061  0.1750535  0.9415140  0.0661247  -0.1091149   0.9442509   | 14.7332     30.9748   
+    1024   8.473e-03   | 0.4970055  0.1763926  0.9391813  0.0655609  -0.1081903   0.9418949   | 20.7432     43.9883   
+    increment of sigma J g_Q per added mass, step by step:  0.4509  0.3742  0.3329  0.3088  0.2939  0.2844  0.2781
+    increment of W1 = E|Y|   per added mass, step by step:  10.9  21.96  44.12  88.47  177.2  354.6  709.3
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.68  IsF 0.69  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.98  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 student tail, tanh curve + ripple, sigma = 0.3, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.4782656  0.1850375  0.9052116  0.1215863  -0.0973467   0.9072638   | 2.1236      2.9852    
+    16     6.780e-02   | 0.4638796  0.1938511  0.8806231  0.1166269  -0.0897882   0.8825332   | 2.8596      4.4081    
+    32     4.780e-02   | 0.4554249  0.1996629  0.8662776  0.1142931  -0.0851335   0.8681023   | 3.9074      6.3887    
+    64     3.391e-02   | 0.4500954  0.2035738  0.8572372  0.1130643  -0.0820737   0.8590036   | 5.4021      9.1750    
+    128    2.395e-02   | 0.4466337  0.2062460  0.8513748  0.1122767  -0.0800230   0.8530966   | 7.5202      13.1155   
+    256    1.695e-02   | 0.4442956  0.2080671  0.8474197  0.1117780  -0.0786351   0.8491120   | 10.5221     18.6783   
+    512    1.198e-02   | 0.4426968  0.2093225  0.8447200  0.1114367  -0.0776854   0.8463919   | 14.7695     26.5447   
+    1024   8.473e-03   | 0.4415912  0.2101943  0.8428535  0.1112032  -0.0770273   0.8445112   | 20.7792     37.6687   
+    increment of sigma J g_Q per added mass, step by step:  0.3648  0.3019  0.2683  0.2466  0.2351  0.2271  0.222
+    increment of W1 = E|Y|   per added mass, step by step:  10.86  21.92  44.08  88.43  177.1  354.5  709.3
+    ratio of successive increments (last three steps):   A 0.68  B 0.69  Gamma 0.68  Sp 0.67  IsF 0.68  sJg 0.68   | wrong versions:  M1 1.42  W2 1.41
+    growth per step of the increment per added mass:     A 0.97  B 0.98  Gamma 0.97  Sp 0.97  IsF 0.97  sJg 0.97   | wrong versions:  M1 2.00  W2 2.00
+    the same for the largest of the six increments:      0.97
+  H1 cauchy tail, tanh curve + ripple, sigma = 0.1, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    8      nan         | 0.4783819  0.1856978  0.9073098  0.1359816  -0.0970826   0.9075043   | 1.8639      7.6802    
+    16     3.954e-02   | 0.4719892  0.1912950  0.8967866  0.1369163  -0.0933475   0.8969788   | 2.2473      9.8408    
+    32     1.993e-02   | 0.4690359  0.1940196  0.8918886  0.1374971  -0.0915146   0.8920783   | 2.6520      12.0790   
+    64     9.985e-03   | 0.4676229  0.1953665  0.8895194  0.1378003  -0.0905897   0.8897073   | 3.0710      14.3737   
+    128    4.996e-03   | 0.4669297  0.1960336  0.8883607  0.1379344  -0.0901364   0.8885477   | 3.4991      16.7159   
+    increment of sigma J g_Q per added mass, step by step:  0.2662  0.2459  0.2375  0.2321
+    increment of W1 = E|Y|   per added mass, step by step:  9.696  20.31  41.96  85.68
+    ratio of successive increments (last three steps):   A 0.48  B 0.49  Gamma 0.48  Sp 0.52  IsF 0.50  sJg 0.48   | wrong versions:  M1 1.04  W2 1.03
+    growth per step of the increment per added mass:     A 0.97  B 0.99  Gamma 0.97  Sp 0.96  IsF 0.99  sJg 0.97   | wrong versions:  M1 2.05  W2 2.04
+    the same for the largest of the six increments:      0.97
+Part 2 (H1): independence of the approximating sequence
+  H1 cauchy tail, tanh curve + ripple, sigma = 0.3, eta = 0.5: three sequences at the same cut-off R
+    R      mass beyond R (of 4R) | max over A, B, Gamma, S_p, int sbar F of |sharp - damped|   |sharp - Q cut|   | F: W level vs Husimi representation
+    16     3.168e-02             | 1.886e-03                                                   3.903e-04         | 2.1e-15
+    64     7.888e-03             | 6.383e-04                                                   2.413e-05         | 2.1e-15
+    256    1.970e-03             | 1.684e-04                                                   1.672e-06         | 2.1e-15
+  H1 student tail, tanh curve + ripple, sigma = 0.3, eta = 0.5: three sequences at the same cut-off R
+    R      mass beyond R (of 4R) | max over A, B, Gamma, S_p, int sbar F of |sharp - damped|   |sharp - Q cut|   | F: W level vs Husimi representation
+    16     9.393e-02             | 1.023e-03                                                   8.973e-04         | 2.6e-15
+    64     4.523e-02             | 4.850e-04                                                   1.046e-04         | 2.6e-15
+    256    2.220e-02             | 2.692e-04                                                   1.401e-05         | 2.6e-15
+Part 3 (H2): pure states without a finite first moment
+  H2 pure state (box wave function on [-0.6, 1.2], chirped), momentum damped by exp(-p^2/2R^2), sigma = 0.3, eta = 0.25, hbar = 0.045
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    4      nan         | 0.9145127  0.2015857  1.7791250  0.1629313  -0.3142500   1.7868120   | 0.8182      1.0073    
+    8      9.364e-03   | 0.9121477  0.2010356  1.7737954  0.1628380  -0.3126208   1.7813602   | 0.8358      1.0519    
+    16     3.000e-03   | 0.9111361  0.2011480  1.7716661  0.1626372  -0.3119147   1.7791929   | 0.8481      1.0846    
+    32     1.082e-03   | 0.9106892  0.2013006  1.7707682  0.1625119  -0.3115981   1.7782821   | 0.8592      1.1141    
+    64     4.594e-04   | 0.9104822  0.2014007  1.7703645  0.1624443  -0.3114499   1.7778735   | 0.8701      1.1430    
+    128    2.195e-04   | 0.9103829  0.2014567  1.7701741  0.1624094  -0.3113784   1.7776811   | 0.8810      1.1719    
+    256    1.097e-04   | 0.9103341  0.2014863  1.7700813  0.1623916  -0.3113431   1.7775874   | 0.8922      1.2012    
+    increment of sigma J g_Q per added mass, step by step:  0.5822  0.7225  0.8416  0.8894  0.8768  0.8545
+    increment of W1 = E|Y|   per added mass, step by step:  1.877  4.098  10.22  23.69  49.91  101.8
+    ratio of successive increments (last three steps):   A 0.48  B 0.58  Gamma 0.47  Sp 0.52  IsF 0.48  sJg 0.47   | wrong versions:  M1 1.00  W2 1.00
+    growth per step of the increment per added mass:     A 0.99  B 1.11  Gamma 0.98  Sp 1.05  IsF 1.00  sJg 0.98   | wrong versions:  M1 2.07  W2 2.06
+    the same for the largest of the six increments:      0.98
+    (mass of the computed Husimi function 1.000000; position variance 0.3599 <= pi^2)
+  H2 pure state (box wave function on [-0.6, 1.2], chirped), momentum damped by exp(-p^2/2R^2), sigma = 0.3, eta = 0.5, hbar = 0.09
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    4      nan         | 0.8508772  0.2054560  1.6614751  0.1371768  -0.2877394   1.6667832   | 0.8267      1.0130    
+    8      1.123e-02   | 0.8479982  0.2048533  1.6551147  0.1355750  -0.2858782   1.6603021   | 0.8546      1.0897    
+    16     4.254e-03   | 0.8465790  0.2051985  1.6521963  0.1348858  -0.2848758   1.6573436   | 0.8773      1.1519    
+    32     1.828e-03   | 0.8458960  0.2055304  1.6508466  0.1345895  -0.2843701   1.6559793   | 0.8989      1.2101    
+    64     8.662e-04   | 0.8455637  0.2057353  1.6502044  0.1344555  -0.2841179   1.6553312   | 0.9205      1.2676    
+    128    4.297e-04   | 0.8454001  0.2058476  1.6498916  0.1343923  -0.2839919   1.6550158   | 0.9424      1.3252    
+    256    2.170e-04   | 0.8453184  0.2059064  1.6497365  0.1343614  -0.2839286   1.6548594   | 0.9647      1.3838    
+    increment of sigma J g_Q per added mass, step by step:  0.577  0.6954  0.7462  0.7483  0.734  0.7204
+    increment of W1 = E|Y|   per added mass, step by step:  2.483  5.336  11.83  24.97  50.88  102.8
+    ratio of successive increments (last three steps):   A 0.49  B 0.56  Gamma 0.49  Sp 0.47  IsF 0.50  sJg 0.49   | wrong versions:  M1 1.01  W2 1.00
+    growth per step of the increment per added mass:     A 0.99  B 1.07  Gamma 0.98  Sp 0.96  IsF 1.00  sJg 0.98   | wrong versions:  M1 2.03  W2 2.02
+    the same for the largest of the six increments:      0.98
+    (mass of the computed Husimi function 1.000000; position variance 0.3599 <= pi^2)
+  H2 pure state (|z - 0.2|^-1/4 exp(-4 z^2), chirped), momentum damped by exp(-p^2/2R^2), sigma = 0.3, eta = 0.25, hbar = 0.045
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    4      nan         | 0.8642744  0.4858747  1.7154541  0.0726699  -0.1845360   1.7238849   | 0.5148      0.4909    
+    8      8.053e-03   | 0.8595816  0.4841407  1.7061530  0.0717821  -0.1830800   1.7145227   | 0.5472      0.5843    
+    16     5.753e-03   | 0.8569783  0.4837553  1.7010188  0.0712743  -0.1819952   1.7093403   | 0.5953      0.7176    
+    32     4.146e-03   | 0.8553250  0.4837026  1.6977666  0.0709471  -0.1812139   1.7060527   | 0.6660      0.9095    
+    64     3.005e-03   | 0.8541926  0.4837222  1.6955415  0.0707217  -0.1806520   1.7038020   | 0.7696      1.1881    
+    128    2.203e-03   | 0.8533843  0.4837512  1.6939539  0.0705605  -0.1802437   1.7021957   | 0.9231      1.5989    
+    256    1.647e-03   | 0.8527881  0.4837765  1.6927829  0.0704415  -0.1799405   1.7010109   | 1.1562      2.2216    
+    increment of sigma J g_Q per added mass, step by step:  1.163  0.9009  0.7929  0.7489  0.7293  0.7192
+    increment of W1 = E|Y|   per added mass, step by step:  4.028  8.364  17.04  34.47  69.68  141.5
+    ratio of successive increments (last three steps):   A 0.71  B 0.78  Gamma 0.71  Sp 0.71  IsF 0.73  sJg 0.71   | wrong versions:  M1 1.49  W2 1.48
+    growth per step of the increment per added mass:     A 0.98  B 1.54  Gamma 0.98  Sp 0.98  IsF 0.99  sJg 0.98   | wrong versions:  M1 2.03  W2 2.02
+    the same for the largest of the six increments:      0.98
+    (mass of the computed Husimi function 1.000000; position variance 0.0491 <= pi^2)
+  H2 pure state (|z - 0.2|^-1/4 exp(-4 z^2), chirped), momentum damped by exp(-p^2/2R^2), sigma = 0.3, eta = 0.5, hbar = 0.09
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    4      nan         | 0.7569155  0.4553515  1.5031264  0.0572960  -0.1468685   1.5099175   | 0.5528      0.6023    
+    8      1.104e-02   | 0.7524747  0.4539761  1.4943580  0.0561823  -0.1453776   1.5010777   | 0.5973      0.7313    
+    16     7.730e-03   | 0.7500063  0.4538610  1.4895058  0.0556020  -0.1442319   1.4961719   | 0.6616      0.9099    
+    32     5.423e-03   | 0.7484761  0.4539987  1.4865049  0.0552538  -0.1434197   1.4931333   | 0.7525      1.1570    
+    64     3.746e-03   | 0.7474787  0.4541467  1.4845507  0.0550300  -0.1428619   1.4911533   | 0.8774      1.4929    
+    128    2.527e-03   | 0.7468248  0.4542585  1.4832702  0.0548841  -0.1424890   1.4898555   | 1.0426      1.9353    
+    256    1.637e-03   | 0.7464078  0.4543335  1.4824536  0.0547912  -0.1422494   1.4890278   | 1.2489      2.4864    
+    increment of sigma J g_Q per added mass, step by step:  0.8005  0.6347  0.5603  0.5286  0.5136  0.5056
+    increment of W1 = E|Y|   per added mass, step by step:  4.024  8.328  16.76  33.32  65.39  126
+    ratio of successive increments (last three steps):   A 0.65  B 0.82  Gamma 0.65  Sp 0.64  IsF 0.67  sJg 0.65   | wrong versions:  M1 1.31  W2 1.31
+    growth per step of the increment per added mass:     A 0.98  B 1.08  Gamma 0.98  Sp 0.97  IsF 0.99  sJg 0.98   | wrong versions:  M1 1.94  W2 1.94
+    the same for the largest of the six increments:      0.98
+    (mass of the computed Husimi function 1.000000; position variance 0.0492 <= pi^2)
+Part 4 (H3): the mixture of number states with weights ~ 1/(n ln^2 n)   [(H2) fails: a test of Lemma C2 only]
+  H3 number states with weights ~ 1/(n ln^2 n), n <= N (the column R is N), sigma = 0.3, eta = 0.5
+    R      added mass  | A          B          Gamma      S_p        int sbar F   sigma J g_Q | W1: E|Y|    W2: abs. flux
+    16     nan         | 0.3020301  0.3020301  0.6040603  0.1798426  +0.0000000   0.6040603   | 1.3343      0.8042    
+    32     3.490e-02   | 0.2736166  0.2736166  0.5472331  0.1637795  -0.0000000   0.5472331   | 1.3685      0.8065    
+    64     2.375e-02   | 0.2624391  0.2624391  0.5248782  0.1576863  +0.0000000   0.5248782   | 1.4097      0.8047    
+    128    1.712e-02   | 0.2561870  0.2561871  0.5123741  0.1540936  +0.0000000   0.5123741   | 1.4584      0.8027    
+    256    1.290e-02   | 0.2520929  0.2520931  0.5041859  0.1516985  +0.0000001   0.5041859   | 1.5158      0.8009    
+    512    1.005e-02   | 0.2491730  0.2491730  0.4983460  0.1499728  +0.0000000   0.4983460   | 1.5835      0.7994    
+    1024   8.050e-03   | 0.2469696  0.2469696  0.4939392  0.1486646  +0.0000000   0.4939392   | 1.6639      0.7982    
+    2048   6.589e-03   | 0.2452383  0.2452383  0.4904767  0.1476312  -0.0000000   0.4904767   | 1.7599      0.7972    
+    4096   5.492e-03   | 0.2438349  0.2438348  0.4876699  0.1467912  -0.0000001   0.4876699   | 1.8758      0.7963    
+    increment of sigma J g_Q per added mass, step by step:  1.628  0.9413  0.7303  0.6349  0.581  0.5474  0.5255  0.511
+    increment of W1 = E|Y|   per added mass, step by step:  0.9788  1.735  2.847  4.449  6.734  9.981  14.58  21.09
+    ratio of successive increments (last three steps):   A 0.78  B 0.78  Gamma 0.78  Sp 0.79  IsF 0.00  sJg 0.78   | wrong versions:  M1 1.20  W2 0.83
+    growth per step of the increment per added mass:     A 0.97  B 0.97  Gamma 0.97  Sp 0.97  IsF 0.00  sJg 0.97   | wrong versions:  M1 1.45  W2 1.01
+    the same for the largest of the six increments:      0.97
+    position variance of the truncations: 0.35, 0.42, 0.51, 0.65, 0.86, 1.19, 1.71, 2.58, 4.01   (diverges: (H2) fails for this state)
+Summary
+  (i)   finite on all 18 sequences: True
+  (ii)  right quantities, largest values over all sequences: ratio of successive increments 0.817 (convergent: <= 0.9);
+        growth per step of the largest of the six increments per added mass 0.995 (bounded: <= 1.15)   ok
+        quantity by quantity the largest growth is 1.539; above 1.15: B of H2 pure state (|z - 0.2|^-1/4 exp(-4 z^2)
+        (there the increment of that quantity is much smaller than the others, or it changed sign at a smaller cut-off and its
+         increment per added mass is still levelling off; see the tables)
+        power check, wrong versions (W1 on all families, W2 on H1 and H2), smallest values: ratio of successive increments 0.997 (not convergent: >= 0.97);
+        growth per step of the increment per added mass 1.454 (unbounded: >= 1.3)   ok
+  (iii) the three sequences differ by at most 3 x (mass beyond R), and the difference decreases with R: True
+  (iv)  inequalities on the states without a finite first moment (largest left/right over 17 states):  r_new 0.0086  r_Xi 0.3353  r_Sp 0.0621  r_h 0.0913  r_E2 0.0269  r_Rp 0.1507  r_N 0.0135   ok
+        for comparison, two false inequalities on the same states:  S_p <= Gamma: 0.155    ||h||^2 <= I~_p/4: 2.672
+        largest |sigma J g_Q - Gamma| / Gamma: 0.0049;  g_Q between 3.3333 and 13.4027
+done in 514 s
+FV NOQ1 CHECK: ALL PASS

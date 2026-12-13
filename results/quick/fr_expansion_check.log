@@ -1,0 +1,22 @@
+Stage FR: checks of the two-shift expansion   (grid L = 7, n = 192; Landau sum to order 12)
+(E1)+(E2): maximal errors over the families, per eta
+  eta    c     | E1 (u=0)     E1 (u=+-t)   | E2 series    E2 coeffs    | W:swap      W:phase     W:sign      W:E0        W:eta=1    
+  0.5    0.3   | 2.34e-10     2.34e-10     | 1.38e-10     1.17e-13     | 8.80e-02    4.76e-01    4.34e-01    2.22e-02    2.04e-02   
+  0.7    0.3   | 1.36e-12     4.61e-12     | 4.41e-12     3.43e-13     | 5.09e-02    1.66e-01    4.06e-01    4.12e-03    8.11e-03   
+  0.9    0.3   | 7.71e-14     1.62e-12     | 6.37e-12     2.23e-13     | 1.36e-02    3.83e-02    3.91e-01    2.78e-04    1.86e-03   
+  0.99   0.3   | 2.77e-14     1.38e-12     | 3.64e-12     7.28e-13     | 1.25e-03    3.37e-03    3.86e-01    2.30e-06    1.58e-04   
+  1      0.3   | 2.48e-14     1.38e-12     | 3.64e-12     1.09e-12     | 1.71e-14    1.71e-14    3.85e-01    1.71e-14    (same)     
+    eta >= 0.99: E2 is taken over the states without zeros (coherent, thermal, mixtures); on the states with zeros or near-zeros of q the direct
+    box average of the score is limited by the grid: c = 0.3, eta = 0.99: 4.9e-06, c = 0.3, eta = 1: 1.2e-04.
+    E1: relative to max|X|.  E2: relative to max(|G - Gamma|, c^2 J).  W: the smallest error of each wrong version over the families
+    (at eta = 1 the versions swap, phase, E0 coincide with the right one by construction, so only "sign" is a test there;
+     W:eta=1 = the end-to-end sum with the eta = 1 coefficients, over the states whose remainder does not vanish by symmetry).
+(E4) the generalized relative bound: max over states of |eta sigma J g_Q - Gamma| / right side
+    c = 0.3  eta = 0.5    with theta = 1/eta: 0.0001 (two coherent states (mixture))    with the eta = 1 right side: 0.0090 (two coherent states (mixture))
+    c = 0.3  eta = 0.7    with theta = 1/eta: 0.0052 (random 5)    with the eta = 1 right side: 0.0141 (random 5)
+    c = 0.3  eta = 0.9    with theta = 1/eta: 0.0060 (random 1)    with the eta = 1 right side: 0.0072 (random 1)
+    c = 0.3  eta = 0.99   with theta = 1/eta: 0.0078 (random 4)    with the eta = 1 right side: 0.0080 (random 4)
+    c = 0.3  eta = 1      with theta = 1/eta: 0.0048 (two coherent states (mixture))    with the eta = 1 right side: 0.0048 (two coherent states (mixture))
+    (ratios <= 1: the bound is not broken.  The second column tells whether the theta-dependence of the right side was needed on these states.)
+time 152 s
+FR EXPANSION CHECK: ALL PASS
